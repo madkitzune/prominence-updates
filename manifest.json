@@ -1,13 +1,17 @@
 {
   "format": 1,
-  "version": "2026-12-29.2",
+  "version": "2026-12-29.3",
   "published": "2026-12-29",
   "notes": [
+    "Четыре новых орудия, в том числе затворная винтовка, с анимациями и звуками (Prom Weapon Tweaks 1.5.1)",
+    "Руническая кузница снимает и ставит руны на уникальное оружие Simply Swords",
+    "Перчатка Механитора: на цепи можно висеть, подниматься, спускаться и качаться (Mini Rooms 0.8.0)",
+    "Капсулы Tech Reborn работают как вёдра: в горелке блейза, печах и рецептах",
+    "Мобы больше не светятся зелёным от цветного света (Colored Light Bridge 1.2.0)",
+    "Сухая трава и другие новинки весеннего обновления Minecraft",
     "Механитор 0.21.0: новый класс, роботы, стационарные орудия и босс «Павший механитор», литания спокойствия",
     "Новые дополнения для Create: Enchantment Industry, Power Loader, Deco, Interiors, Bells & Whistles",
     "Tom’s Simple Storage и терминалы хранилища для механизмов Create",
-    "Create: Mini Rooms 0.7.3 и вкладки Create Tab Hub",
-    "Новое оружие и сферы в Prom Weapon Tweaks 1.4.0",
     "Цветной свет от ядер и проводников Механитора",
     "Выбранные обновления сборки 4.2.0"
   ],
@@ -1069,19 +1073,19 @@
   },
   "files": [
     {
-      "path": "mods/prom_weapon_tweaks-1.4.0.jar",
-      "sha512": "ac13b1b86898e156ba1eb26498a8fa6b6294937849de9b55c0dd0cbaf81215cbd2de93cccb78e0d113f827cf46f1038704498d240dc53cedfdc8a7ae2d9e5d67",
-      "size": 4370391,
-      "url": "files/ac13b1b86898/prom_weapon_tweaks-1.4.0.jar",
+      "path": "mods/prom_weapon_tweaks-1.5.1.jar",
+      "sha512": "793b7af6a0d30b3cb4295f83588c8c25fd61b21af0e0cf01bc673045beb834429a01589cfaafae68f27537826189dad0b73a5d3629eb639c1f992225fa8c5157",
+      "size": 5510766,
+      "url": "files/793b7af6a0d3/prom_weapon_tweaks-1.5.1.jar",
       "replaces": [
         "prom_weapon_tweaks-*.jar"
       ]
     },
     {
-      "path": "mods/create_mini_rooms-0.7.3.jar",
-      "sha512": "c5171aa769e4640a15ffe4e4e3bb2b9f2875a74e50fee476eaa7a897da7c637bcfbb894ccf025418ca0b41f3f8aa7e68b4f8fbd8cc076d87d57e81561962dadd",
-      "size": 617144,
-      "url": "files/c5171aa769e4/create_mini_rooms-0.7.3.jar",
+      "path": "mods/create_mini_rooms-0.8.0.jar",
+      "sha512": "4292832925c9b19b918918f78e3759895b81f9c5c5b2283d637435e3aa94579520775cc0a18c6375cac179d16905499e94b7ec8f37d108c751cc013d809599b7",
+      "size": 625136,
+      "url": "files/4292832925c9/create_mini_rooms-0.8.0.jar",
       "replaces": [
         "create_mini_rooms-*.jar"
       ]
@@ -1187,10 +1191,10 @@
       ]
     },
     {
-      "path": "mods/colored-light-bridge-1.1.0.jar",
-      "sha512": "fe46f90a3225659a58b42df1609c4af5a33523a26659e897c4f8500125f0302859558c6b34578549aae0bb76fb4e7d98df711c552ef85b2c424a3d9f68ce5d34",
-      "size": 14677,
-      "url": "files/fe46f90a3225/colored-light-bridge-1.1.0.jar",
+      "path": "mods/colored-light-bridge-1.2.0.jar",
+      "sha512": "1b13c6b81ddf34a447c7ed957341125a73756297fd549dd255002ffaf8220551c669252371a2c24e80df9b11dbb60d3e7d039d32679bcca69199e8d882e12df0",
+      "size": 16820,
+      "url": "files/1b13c6b81ddf/colored-light-bridge-1.2.0.jar",
       "replaces": [
         "colored-light-bridge-*.jar"
       ]
@@ -1343,6 +1347,24 @@
       "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/nvqkBIsD/toms_storage_fabric-1.20-1.7.1.jar",
       "replaces": [
         "toms_storage_fabric-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/cell_buckets-1.0.0.jar",
+      "sha512": "8b2adad922f50b536c2c3672be7a33256669d8f093e7319181d162b7f7eb703d1499bd2b8e4642082d19548fd434f2150ae70ef7de41079b2d3d885bdf5f6ed4",
+      "size": 11913,
+      "url": "files/8b2adad922f5/cell_buckets-1.0.0.jar",
+      "replaces": [
+        "cell_buckets-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/spring_to_life-fabric-1.3.3-1.20.1.jar",
+      "sha512": "bf0e9bfe03f8e9c3e99afd5d31d1a2b367b15b7a85d282d1724d2aa81cf6a9264d380d43191286f3b910dd92917498cd78c95ff8604624ce1e0434c280d84eff",
+      "size": 1808445,
+      "url": "https://cdn.modrinth.com/data/RU1Os6h8/versions/OuzRoxbU/spring_to_life-fabric-1.3.3-1.20.1.jar",
+      "replaces": [
+        "spring_to_life-fabric-[0-9]*.jar"
       ]
     }
   ],
