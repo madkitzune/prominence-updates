@@ -1,0 +1,4 @@
+{
+  "_comment": "pan_dishes: true = Croptopia frying-pan dishes are cooked in the Farmer's Delight skillet; false = they are crafted with Croptopia's frying pan as before. Restart or /reload after a change.",
+  "pan_dishes": true
+}
