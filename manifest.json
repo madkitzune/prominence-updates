@@ -1,9 +1,11 @@
 {
   "format": 1,
-  "version": "2026-12-29.1",
+  "version": "2026-12-29.2",
   "published": "2026-12-29",
   "notes": [
-    "Механитор 0.20.2: новый класс, роботы, стационарные орудия и босс «Павший механитор»",
+    "Механитор 0.21.0: новый класс, роботы, стационарные орудия и босс «Павший механитор», литания спокойствия",
+    "Новые дополнения для Create: Enchantment Industry, Power Loader, Deco, Interiors, Bells & Whistles",
+    "Tom’s Simple Storage и терминалы хранилища для механизмов Create",
     "Create: Mini Rooms 0.7.3 и вкладки Create Tab Hub",
     "Новое оружие и сферы в Prom Weapon Tweaks 1.4.0",
     "Цветной свет от ядер и проводников Механитора",
@@ -1085,10 +1087,10 @@
       ]
     },
     {
-      "path": "mods/mechanitor-0.20.2.jar",
-      "sha512": "46e2a7c0b20219185928314b9b6762c357a34862143b4b0ad44ab3b24a0d75085e699a45d82d13047a226c2e3220f36beeaa73eaf9e04eac8e7d4308fca8e4d5",
-      "size": 9655353,
-      "url": "files/46e2a7c0b202/mechanitor-0.20.2.jar",
+      "path": "mods/mechanitor-0.21.0.jar",
+      "sha512": "f63cd749eac4c01e4e1069f5f1830b9248c1d4358dfe06f41f1734371105e47eb0e08c62fdaf303fd7776d28db8b16520ab119f77bdc450b71087dfb416d4c5e",
+      "size": 9659081,
+      "url": "files/f63cd749eac4/mechanitor-0.21.0.jar",
       "replaces": [
         "mechanitor-*.jar"
       ]
@@ -1261,6 +1263,87 @@
       "sha512": "91d1a57f301cc9ec724a9ec5ed7965fd7c6ee7dd63905fbe813cfd4111a3cca40fcfca6423a7ccb0f6526d6d5f3706a85fe1df940b6bbdd6738a5862f2c714d4",
       "size": 3529,
       "url": "files/91d1a57f301c/prom_vaaz_trades.zip"
+    },
+    {
+      "path": "mods/bellsandwhistles-0.4.5+1.20.1-FABRIC.jar",
+      "sha512": "5c7207da3badad77a394e54d18cc38f5933ddec60a2d86b223ed3c0dbd89b6fd135774215d79190157b2f60ee5bd644dca81c4e225db2d1ebde1bcdab3e8dcca",
+      "size": 216802,
+      "url": "https://cdn.modrinth.com/data/gJ5afkVv/versions/m0GUubvz/bellsandwhistles-0.4.5%2B1.20.1-FABRIC.jar",
+      "replaces": [
+        "bellsandwhistles-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/create-dragons-plus-fabric-1.20.1-1.11.9.jar",
+      "sha512": "457c204fcd88e6e267ea162abcea6a00b756eceb572435ee6856974363b0047b4c8192001dd71e2a80bbcba2214b973b965d95aa16625a9da966f497f8014b8e",
+      "size": 811569,
+      "url": "https://cdn.modrinth.com/data/dzb1a5WV/versions/dvnIbsev/create-dragons-plus-fabric-1.20.1-1.11.9.jar",
+      "replaces": [
+        "create-dragons-plus-fabric-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/create-enchantment-industry-fabric-1.20.1-2.5.4.jar",
+      "sha512": "12b6ed76c43069fdff2676c72f8a6a0d1eaab659ecb544cb803f0778f7ed6f0e550f908414c7b65941f0cceda85199a587db80ccc69370b86963d2eae4edb3ed",
+      "size": 1687005,
+      "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/mtiLMpfe/create-enchantment-industry-fabric-1.20.1-2.5.4.jar",
+      "replaces": [
+        "create-enchantment-industry-fabric-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/create_power_loader-2.0.3-mc1.20.1-fabric.jar",
+      "sha512": "d125eefe299fbe7fde5abbad7b0994a63ec7e165a26bf8fc726734ead4231189a04331af829abd495c31efea678ea212ceb62b493cc6d57f3949cd3ceda89f39",
+      "size": 536087,
+      "url": "https://cdn.modrinth.com/data/E9MuZ1zB/versions/vcpBjegc/create_power_loader-2.0.3-mc1.20.1-fabric.jar",
+      "replaces": [
+        "create_power_loader-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/createcontraptionterminals-fabric-1.20-1.2.0.jar",
+      "sha512": "02dbd91278304825a300526e3dadec84988de60d8e221079faf259de0a43ee54a0fbcbebff2703985decb7f741720846e59a148bf92c9f30396772caff187c2a",
+      "size": 88760,
+      "url": "https://cdn.modrinth.com/data/gOPAFzp0/versions/WIS6BQn2/createcontraptionterminals-fabric-1.20-1.2.0.jar",
+      "replaces": [
+        "createcontraptionterminals-fabric-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/createdeco-2.1.1-1.20.1-fabric.jar",
+      "sha512": "96153a62eac6c98d80a29ff5186cf38c304ffaa0463867c6ac6826db8b3234230e78503dcbbac2bc81d467c9f2a07d4fb3b1908d7b6e85d775aabc1492c682d1",
+      "size": 3492044,
+      "url": "https://cdn.modrinth.com/data/sMvUb4Rb/versions/OHgy53E6/createdeco-2.1.1-1.20.1-fabric.jar",
+      "replaces": [
+        "createdeco-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/interiors-1.20.1-fabric-0.6.0.jar",
+      "sha512": "dc54c24d378cec5414005e383e6112642fa00f938e47a3c508ea8090b51cabb669d08d519f0de86f24b45563f3a52c1d6022d9b9094b977b0ea713bde257202e",
+      "size": 507098,
+      "url": "https://cdn.modrinth.com/data/r4Knci2k/versions/o01QffwP/interiors-1.20.1-fabric-0.6.0.jar",
+      "replaces": [
+        "interiors-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/silk-all-1.10.1.jar",
+      "sha512": "d5e8d8108f5d91ea1a89332e65705482378702dfe23b185a9784b0349df28f429d4af5b8908181bd4820ba89bf6aca9b2687523543daaf6b79c946d4fe7908c0",
+      "size": 903071,
+      "url": "https://cdn.modrinth.com/data/aTaCgKLW/versions/3H0nUJhq/silk-all-1.10.1.jar",
+      "replaces": [
+        "silk-all-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/toms_storage_fabric-1.20-1.7.1.jar",
+      "sha512": "0e94f6b240fe7afc93b1c314806edb6b8ffb5b7c2827051cb336bcb48c64e3e5e5199ca09fac1d3b9da58b1b85544a9e90af015fa73aa795a0bce04fb6d6048d",
+      "size": 1537265,
+      "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/nvqkBIsD/toms_storage_fabric-1.20-1.7.1.jar",
+      "replaces": [
+        "toms_storage_fabric-[0-9]*.jar"
+      ]
     }
   ],
   "remove": [
