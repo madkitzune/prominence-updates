@@ -1,0 +1,1280 @@
+{
+  "format": 1,
+  "version": "2026-12-29.1",
+  "published": "2026-12-29",
+  "notes": [
+    "Механитор 0.20.2: новый класс, роботы, стационарные орудия и босс «Павший механитор»",
+    "Create: Mini Rooms 0.7.3 и вкладки Create Tab Hub",
+    "Новое оружие и сферы в Prom Weapon Tweaks 1.4.0",
+    "Цветной свет от ядер и проводников Механитора",
+    "Выбранные обновления сборки 4.2.0"
+  ],
+  "base": {
+    "id": "4.1.9-to-selective-4.2.0",
+    "from": "4.1.9",
+    "archiveUrl": "https://cdn.modrinth.com/data/EGs3lC8D/versions/yeYyzK5M/Prominence%E2%84%A2%20II%20Hasturian%20Era%20v4.2.0.mrpack",
+    "operations": [
+      {
+        "kind": "mod",
+        "path": "mods/MoogsFortressReimagined-universal-1.20-1.0.0.jar",
+        "url": "https://cdn.modrinth.com/data/BKn4wrii/versions/OfEpHlWP/MoogsFortressReimagined-universal-1.20-1.0.0.jar",
+        "sha512": "0b11676890a49bc48f02d07a0e6113c9ba0aa0835ff3a534cb0e49f8d53c34e742878bd67dd7644b9f5eb8c53b4f2a7d35fe4c375bfd9382ca8bd8f761920419",
+        "size": 9354931
+      },
+      {
+        "kind": "mod",
+        "path": "mods/MoogsMineshaftsReimagined-universal-1.20-1.2.0.jar",
+        "url": "https://cdn.modrinth.com/data/z25hqseO/versions/zJYSGc8Y/MoogsMineshaftsReimagined-universal-1.20-1.2.0.jar",
+        "sha512": "dfb818a755fcef8e70c54b0143ee9e8d1e18b6e43d254baca5ed254ce3335eef3287aff73c96247c0b2f0abf04b6f4019141a8c8865fc86473d390dab18fcff5",
+        "size": 4868416
+      },
+      {
+        "kind": "mod",
+        "path": "mods/MoogsNetherStructures-universal-1.20-3.2.0.jar",
+        "url": "https://cdn.modrinth.com/data/nGUXvjTa/versions/dtJgFb6Y/MoogsNetherStructures-universal-1.20-3.2.0.jar",
+        "sha512": "dcb7224e8ace94b7d30a414416daba317471a3a78bee0cb6760c538a73cda34ee1e75bd726e4d7287dd5ad0845d46c3265a58bacbfad4e7a50d097e28b216181",
+        "size": 4266191
+      },
+      {
+        "kind": "mod",
+        "path": "mods/MoogsOceanStructures-universal-1.20-1.2.0.jar",
+        "url": "https://cdn.modrinth.com/data/ZKBkklMv/versions/LOQlnoQf/MoogsOceanStructures-universal-1.20-1.2.0.jar",
+        "sha512": "0548499754fb35706baf5a90617ee1e5c366b41d7d9e6965ff1d9dc7bd0888835d6884f8d2adb81c3f88bc65f1d93426c6f37978c9db80771c829b81f6c53faa",
+        "size": 1487442
+      },
+      {
+        "kind": "mod",
+        "path": "mods/MoogsPaths-fabric-1.20.1-1.2.1.jar",
+        "url": "https://cdn.modrinth.com/data/HDB8pnki/versions/u0VRFe9s/MoogsPaths-fabric-1.20.1-1.2.1.jar",
+        "sha512": "2ebcd957a8faa4a2d5ed4cbd26eccc0c3f271435d1c8bd8afe2e76b919d238c4f8400441c8d4fcd43de4296b258ea0236ac834265bdbb27e6dd0059d7bfc420b",
+        "size": 379063
+      },
+      {
+        "kind": "mod",
+        "path": "mods/MoogsTemplesReimagined-universal-1.20-2.1.0.jar",
+        "url": "https://cdn.modrinth.com/data/UNanzCXS/versions/zNLz81CQ/MoogsTemplesReimagined-universal-1.20-2.1.0.jar",
+        "sha512": "90a4358551aaecfc9c30e8a5551358ce2674e2d310d63639782b40d04d2cb95681b0c23479343cda77d5c6411504ccf93d3da1b5179198cfdd16b76d08eb9749",
+        "size": 2225481
+      },
+      {
+        "kind": "mod",
+        "path": "mods/disable-lightning-render-fabric-1.1.0-1.20-1.21.11.jar",
+        "url": "https://cdn.modrinth.com/data/3UyF1FkJ/versions/u3ncFzzz/disable-lightning-render-fabric-1.1.0%2B1.20-1.21.11.jar",
+        "sha512": "653bf5517972a5056146b12c21d8c311af4aee511e88de7245190ed75001b76965f39d824ad5e642f5031d65ea8a7e9de45768cb4d46007605e7f4d0f14316cc",
+        "size": 14287
+      },
+      {
+        "kind": "mod",
+        "path": "mods/dreadtide_restored-1.0.0.jar",
+        "entry": "overrides/mods/dreadtide_restored-1.0.0.jar",
+        "sha512": "88f91572bf228c0ce1732effd075494e9e877061c9b49b0a963019185e2dc4a9213d530e3a94581521e3bde722f29e40c1e206a9cc63a06c5609354e7b9e2a72",
+        "size": 9700
+      },
+      {
+        "kind": "mod",
+        "path": "mods/effect-limiter-fabric-1.0.1-1.20.1.jar",
+        "entry": "overrides/mods/effect-limiter-fabric-1.0.1-1.20.1.jar",
+        "sha512": "9d39e6f8286b410ba0e1f6cbb0ccf675505d0ceb6c7fcda54da4cbdd4717166c475674bedca3d6d59d878606304cf83a112537fc99fed7a2869889fced989092",
+        "size": 76508
+      },
+      {
+        "kind": "mod",
+        "path": "mods/obe-1.20.1-1.2.16.jar",
+        "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/fLrHXWrh/obe%2B1.20.1-1.2.16.jar",
+        "sha512": "c07e27af5b691475184d319341b3f90196a31e75ac4bb5ac959276072ae7682ff61e6d3c206618229d263616904341f0ea84e6848e9e77fa56c1c2cdd7c40fd8",
+        "size": 273914
+      },
+      {
+        "kind": "mod",
+        "path": "mods/telescope-fabric-1.0.0-1.20-1.20.4.jar",
+        "entry": "overrides/mods/telescope-fabric-1.0.0-1.20-1.20.4.jar",
+        "sha512": "03b3ad55c441c6f079def6d4eae3885df3e616f5c924c9f4f27816397b29f11bac87fbd21a238d51829c129f5e8c69b1ba9e915a878ee28251f3c81b289f4c70",
+        "size": 28567
+      },
+      {
+        "kind": "mod",
+        "path": "mods/vanilla-enchants-expanded-fabric-1.0.0-1.20.1.jar",
+        "entry": "overrides/mods/vanilla-enchants-expanded-fabric-1.0.0-1.20.1.jar",
+        "sha512": "4cf8dd93bfffb7353d3a95f10bee2dd4e3d1e513e656d03bfdcdb2255b505b8ad96fe3d974f849c81b6d0f7c0a74de8a131819644a61f12820f918a9b4997b06",
+        "size": 55459
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/YungsBetterDesertTemples-1.20-Fabric-3.0.3.jar",
+        "oldHash": "29839615e042435b0fdacab2b97524a6689190692a289c25e305dbaec34764f38e70c65cfd77b49ac0dcc549281b61cfe244edc62809082e39db54990ef84cbf",
+        "oldAlg": "SHA512"
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/YungsBetterJungleTemples-1.20-Fabric-2.0.5.jar",
+        "oldHash": "ea08ade714376f48cabdddd2e4b7376fc5cc5947e3911583ba4e182ab22c1335c884043441725cde21fb6e84402d17c43f509ade339d46a1a1db40f0e77ee81a",
+        "oldAlg": "SHA512"
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/YungsBetterMineshafts-1.20-Fabric-4.0.4.jar",
+        "oldHash": "82d6e361ef403471beaaf2fa86964af541df167da56f53b820e5abfac693f63dd5d6c0aafbc9e9baa947b42a57c79f069ed6ede55e680a2523d2ca7f2e538b13",
+        "oldAlg": "SHA512"
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/YungsBetterNetherFortresses-1.20-Fabric-2.0.6.jar",
+        "oldHash": "a752f0dea20fa86e6d3a4f87d180af706b2ad5e3d434185aaa624692fc55329a2e2e410e67f843ec982e7b90ae63565b4aed43adbee6c50ded403ef50d91d7fd",
+        "oldAlg": "SHA512"
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/AmbientSounds_FABRIC_v6.3.11_mc1.20.1.jar",
+        "oldHash": "fd496f4b39d8f9c64df661c6d2b8d4eba8c0d3cb240d3308449fd25939311bd940cb7a02dca4e405e3744e8309c7a84b0bc45c458c7d41dab44cd2c4c1a02cf1",
+        "oldAlg": "SHA512",
+        "path": "mods/AmbientSounds_FABRIC_v6.3.12_mc1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/fM515JnW/versions/1OMjnkjU/AmbientSounds_FABRIC_v6.3.12_mc1.20.1.jar",
+        "sha512": "ea77b30f8ccd7dffa4eb1af5f3b6890f6c81e50e41cd75e57dcd7174aa0d03d5fd8b94aad5f89452246b23efae8916d0c4c9c4f70c36f72b74952fca9adabdb6",
+        "size": 53436544
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/BuildingWands-fabric-MC1.20.1-3.0.5.jar",
+        "oldHash": "99de02cd99a55aed4b922c7cf302b3cd003398dea0deb7e91ee3462cb9be1a32d6a3c5685a723967a71c37f2f2ec486a55ae358aa2fbc87fff26eeae1523430b",
+        "oldAlg": "SHA512",
+        "path": "mods/BuildingWands_3.3.4_release_fabric_1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/XkisZUfp/versions/SUINyoHA/BuildingWands_3.3.4_release_fabric_1.20.1.jar",
+        "sha512": "f816393ad7277f57e7792b28f5647dea357bca5ca8af4b01f860f4a271d6b96f379646295477252b45565128325ebdb662bfe5de9fe98f92309856c508997e13",
+        "size": 1832115
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/Create_Questing-FABRIC-1.0.1.jar",
+        "oldHash": "bb79e7f19b0708fa6092c8a86a59dfdfc14e90781e9078c1c96bef651e573895d08028db62eae31d782a3a11a838fbe7953831e9471245f08389651cebd1b3dc",
+        "oldAlg": "SHA512",
+        "path": "mods/Create_Questing-FABRIC-1.20.1-1.0.0.jar",
+        "url": "https://cdn.modrinth.com/data/jUlR3XZM/versions/IzSah8u8/Create_Questing-FABRIC-1.20.1-1.0.0.jar",
+        "sha512": "5dd9c67b5985ed02c6b4a723b5aadfd26d659e7359129d9168a1a2a72aaf453d55e6fce1e2736fd5c7c5375f71cf8d885d447f5d4c0bb3ae6bc95b2bf0f920f4",
+        "size": 583483
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/CreativeCore_FABRIC_v2.12.41_mc1.20.1.jar",
+        "oldHash": "54b056031e26cb957329129188d946b1d6f07df3f987b962aadd1c3fb4ed81109833c6127a5fae889aaabb2f6a6968bd56abfad8d9d09317bdc6947ab7f268dc",
+        "oldAlg": "SHA512",
+        "path": "mods/CreativeCore_FABRIC_v2.12.42_mc1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/6RGWec5b/CreativeCore_FABRIC_v2.12.42_mc1.20.1.jar",
+        "sha512": "ddc1838c3e5ccb102b8f3744911009404e03fa3d4341278cc4038d7e3f2c99d60e2c9f15db9afd5b6f6f8e8960b9caebf7da83fc922884cc60ddac62eabfc6d5",
+        "size": 1207558
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/Essential_1-5-2_fabric_1-20-1.jar",
+        "oldHash": "655054c3b8c01e8ec6ced0aa317790b45a4f1925dc63d4162415dce0b9e693a90ac0756ff6454809ffac2aca5775c71063f4026cb974facf6e8f35ed25c682c5",
+        "oldAlg": "SHA512",
+        "path": "mods/Essential_1-5-3_fabric_1-20-1.jar",
+        "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/EWyXUCJC/Essential_1-5-3_fabric_1-20-1.jar",
+        "sha512": "f47407e9dd7af19653112f9a90e8c05b2501a32e047afd2d42c8a0fdfac446fb511e259b710381dc107c15e2a9b2de71f52ad16fff422033a7b4155b27500ee8",
+        "size": 53955181
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/EuphoriaPatcher-1.10.5-r5.9.3-fabric.jar",
+        "oldHash": "683d3b1d4c123247b1b0745683c7788ed0b30daeeb30d2e7f8b4d66193c7c7a0d228813fe47d83138af381423e37a9377dd7fd2e0818803b1e380d30ec4ad2e6",
+        "oldAlg": "SHA512",
+        "path": "mods/EuphoriaPatcher-1.11.7-r5.10.1-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/RLCsf0fB/EuphoriaPatcher-1.11.7-r5.10.1-fabric.jar",
+        "sha512": "a7b13a640d19082bc3684e562ce519a2ce9a84e6b67668c775f0aefd77fb0ff049bdd48a6cfea7277a7bc6e7ef4cd7e949fc029a77cdf65ce7532eaad786d8bb",
+        "size": 4196051
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/ImmediatelyFast-Fabric-1.5.5+1.20.4.jar",
+        "oldHash": "8733e4f1fcd64581979f93f2580ae9f530e64ba21e90b2a46d4c1bdcb802e5a53a49a160e4dae06ec9e4d7829ea34715c9c9e1c2bfd7238b4de7fccfbc482ffd",
+        "oldAlg": "SHA512",
+        "path": "mods/ImmediatelyFast-Fabric-1.5.6-1.20.4.jar",
+        "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/Idc4tXPI/ImmediatelyFast-Fabric-1.5.6%2B1.20.4.jar",
+        "sha512": "a8b7c254569a144474cae63b44a174905a13f3d5774c078d39ee58e15ba89abf011f26637a17dd7345c2200417809ba39d20f1e08bb995d7a568d3a7ac3294a8",
+        "size": 348868
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/IrisSearch-1.8.4-fabric.jar",
+        "oldHash": "49a089a3b3e1e1d221174f0e89786e5e0f7b8c0a5042f688fb43281837be3bfc2b0d5f58035b0ef9a5e034e692364ee93210abf1f3228a1a0615622b00c48273",
+        "oldAlg": "SHA512",
+        "path": "mods/IrisSearch-1.9.0-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/bkAgg84v/versions/8Y2FB9Sz/IrisSearch-1.9.0-fabric.jar",
+        "sha512": "43e3d416466fba82faddc2d96369bac5c4d5fc44a80b6531e3a524aa09fccb231d70cde40542e056b1beef64d7d7e69e58f699d58e90e6f1ef63aa67ef8bcbdd",
+        "size": 261134
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/JustEnoughStructures-fabric-1.20.1-1.2.0.jar",
+        "oldHash": "2036889206",
+        "oldAlg": "CRC32",
+        "path": "mods/JustEnoughStructures-fabric-1.20.1-1.3.1.jar",
+        "url": "https://cdn.modrinth.com/data/FLDP7V2S/versions/UHvJFA7C/JustEnoughStructures-fabric-1.20.1-1.3.1.jar",
+        "sha512": "59b013533109a4f76f674b1cde35bcc7695788635a633cb9bae26bf58539165deb2e1b61612be60338bf30ba97bc66a0fbdbf96e9145f3cad87e43426380b6bd",
+        "size": 1287408
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/MoogsEndStructures-universal-1.20-2.1.0.jar",
+        "oldHash": "2638eb5697278f63dc06095702f0cfc1258cf59526be23ac19d5866f33c3f04c5079218eea656dd3ecbd9dc2fdbc5492037625cf9c7a2e9deaa2ece8943e38f1",
+        "oldAlg": "SHA512",
+        "path": "mods/MoogsEndStructures-universal-1.20-2.2.0.jar",
+        "url": "https://cdn.modrinth.com/data/r4PuRGfV/versions/go76wyIR/MoogsEndStructures-universal-1.20-2.2.0.jar",
+        "sha512": "25b833b12e1f8579be256db192bf3acd3162d410be151ad072a9cb8f88bf30e7f4a41aade53d8dab8395bc74af53c640a7ff5c14716a43531e69cf5d9597ef64",
+        "size": 2326634
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/MoogsStructureLib-fabric-1.20-3.4.2.jar",
+        "oldHash": "e4a62cb03711094b222e6f8aa12c4db4738f9d85922ab19ad5bc169919e26fbd5d7a4d12d02cba82e4ea976d771eea597196bb5f874ad6a2da34a40112f08da2",
+        "oldAlg": "SHA512",
+        "path": "mods/MoogsStructureLib-fabric-1.20-4.1.1.jar",
+        "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/56TlEBkJ/MoogsStructureLib-fabric-1.20-4.1.1.jar",
+        "sha512": "25100e4d7c54d80d7d0e14fd3935b950f58767d6cf6e52eea54a1c301ddc365eb34b8b28c66904f536d13c75bad56459cb8b00d209ce8d739e0cdde723a7e7ca",
+        "size": 1184616
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/MoogsVoyagerStructures-universal-1.20-5.1.3.jar",
+        "oldHash": "eb1df849f0ba62c78b4629514b3b50fb9a686c5d648ab361ad1c3452f20db90be43c5fdee7c467b901e9581a3f83ad6ed484908076392dc52df48ed4c312a33a",
+        "oldAlg": "SHA512",
+        "path": "mods/MoogsVoyagerStructures-universal-1.20-5.2.0.jar",
+        "url": "https://cdn.modrinth.com/data/OQAgZMH1/versions/SDoFSlpx/MoogsVoyagerStructures-universal-1.20-5.2.0.jar",
+        "sha512": "b6168ad0ff6336b9e27d24ad696b87b51cba01bafc55e762ebd39fc5b502ac899e74f8a5647068fb399d0e1b488bb55055dcbf202ad6e4019804786b7e803f77",
+        "size": 2485484
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/Prominent-GLOBAL-MC1.20.1-4.1.8.jar",
+        "oldHash": "3781594998",
+        "oldAlg": "CRC32",
+        "path": "mods/Prominent-GLOBAL-MC1.20.1-4.2.0.jar",
+        "entry": "overrides/mods/Prominent-GLOBAL-MC1.20.1-4.2.0.jar",
+        "sha512": "651ac7d85a5700755da4cc1a0807d645dde78a8247de3363ab70fc2d10be7b5dd44919862d0e51998d18e12fc8d015064c314302de5bc8c74da3052547ae7430",
+        "size": 68836508
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/Steam_Rails-1.7.3+fabric-mc1.20.1.jar",
+        "oldHash": "1dec6a47a9fa7ae6ae2e9e6f858e4d148471b208fcfe4f517570773f00243a99d1c07ca6a8dbd0d47cf09fd38172a04bb89b3a46ebd5817f1b4ff21a7eedeae2",
+        "oldAlg": "SHA512",
+        "path": "mods/Steam_Rails-1.7.4-fabric-mc1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/ZzjhlDgM/versions/f1qqv2gc/Steam_Rails-1.7.4%2Bfabric-mc1.20.1.jar",
+        "sha512": "b529bd063d27f8ac046ceba2891ec08773b2f0240350d5d8a2f23cd9141cd56fba3e3806700515a8a8d8335be20f34e53df0aa78a749210e1179d18e377636a8",
+        "size": 17105096
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/ad_astra-fabric-1.20.1-1.15.20.jar",
+        "oldHash": "5d5b5e8cc24cc5a255a701139bec1f4ab289f790d5e2935a5921f7748a5de2860a238900b3fcb6f27cc4fcf7754464be70ac412b3bc195256686378a99bd0b57",
+        "oldAlg": "SHA512",
+        "path": "mods/ad_astra-fabric-1.20.1-1.15.21.jar",
+        "url": "https://cdn.modrinth.com/data/3ufwT9JF/versions/18wLDrwY/ad_astra-fabric-1.20.1-1.15.21.jar",
+        "sha512": "cd351707e05a62f7b31092564297a01b33fd5701c5189daa3bdb6f2a63a50716b394b07b857309e7960d0f6adc7d5d42c50ac37af039b206e29dbcb006483880",
+        "size": 7317466
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/amecs-bundle-1.6.6-mc1.20.jar",
+        "oldHash": "4458b0fdec88419c6b1a6f88c894864966f360f7def1c42a6aaded3c2bc744ed2de882c29a67a4702b6d6c47823327c1830e50e77155ccc2a6aab65a282b517e",
+        "oldAlg": "SHA512",
+        "path": "mods/amecs-bundle-1.6.7-mc1.20.jar",
+        "url": "https://cdn.modrinth.com/data/rcLriA4v/versions/Nn6k55d5/amecs-bundle-1.6.7%2Bmc1.20.jar",
+        "sha512": "aac96f8195e13d02fb2c00dba6ecb9da0911bf1e45e05bfb22e20c0fa9dcc8fc453a0dddf1f8a5a460fc111d847167a06348285dbcd9baa50d42605b60c801b9",
+        "size": 187008
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/bpmelodies-fabric-1.20.1-1.0.2.jar",
+        "oldHash": "979eb5cd25e6a3abc530b55757fba403126bbc38719cc0009b130104c4159678c740cc461a12b5a78f8512c677580e7eb52e2f605914e71fa168187961fefc49",
+        "oldAlg": "SHA512",
+        "path": "mods/bpmelodies-fabric-1.20.1-1.2.3.jar",
+        "entry": "overrides/mods/bpmelodies-fabric-1.20.1-1.2.3.jar",
+        "sha512": "616a020f2017507239a80d6bde9e385c331d9789149f7ade6934aff8f02ebf65d8e5c4ec7646a222dc98e7368653b4d0e446101d502048052b8cbdbaa7237dc8",
+        "size": 135697
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/chatanimation-fabric-1.3.5+mc1.20.1.jar",
+        "oldHash": "eed0752f030ab163638004b1dcc39f55d79e38b6958ee5d738da6da0908ded6701188de458adb00999192ef4d47aca063919b75e980f3dabad720d2dc4e9ff07",
+        "oldAlg": "SHA512",
+        "path": "mods/chatanimation-fabric-1.3.6-mc1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/aeGcn4NZ/chatanimation-fabric-1.3.6%2Bmc1.20.1.jar",
+        "sha512": "cac19d657ac4ab607f495b7808f887f206a21b530d7ba5f7f2d68d14b758f26a7dc3b1b4c602419b32f113a54e7c2108d9233c928d863b570e6c120d03a3eb09",
+        "size": 424271
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/cloth-config-11.1.136-fabric.jar",
+        "oldHash": "2da85c071c854223cc30c8e46794391b77e53f28ecdbbde59dc83b3dbbdfc74be9e68da9ed464e7f98b4361033899ba4f681ebff1f35edc2c60e599a59796f1c",
+        "oldAlg": "SHA512",
+        "path": "mods/cloth-config-11.1.165-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/skiAGc3N/cloth-config-11.1.165-fabric.jar",
+        "sha512": "b4bd3750e2e677041a7a6578a99439709aaa8a30e9ca722f950bacdb16784b0851372bd8a3979e1ad19d1dfbfa64d5fa8b32bb612a0f4d8a9b9193e966252a9c",
+        "size": 1173023
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/collective-1.20.1-8.87.jar",
+        "oldHash": "598310391e5d92099d91bfceadd2f2571cdf9d4d751a7c22995dae4b93f1152a9426b8bbea04818978a8fe04808b5da1f3cc576140185ebc43763c4bb5e57ab8",
+        "oldAlg": "SHA512",
+        "path": "mods/collective-1.20.1-8.99.jar",
+        "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/tMjTlruc/collective-1.20.1-8.99.jar",
+        "sha512": "67e7f26537aaa3139d129dcb41df74c7bb3a5692e541192c42b43e5068600f1ed15c00a1207f8d39f6a0c19a53e2fb4967d6824a6ea35b8fb17edf593b6ddcbe",
+        "size": 1224012
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/colorwheel-fabric-1.3.2-mc1.20.1.jar",
+        "oldHash": "cd4d18e7214509935e4dc47353fc9cca97429cbe8b18e3f2fb54d2adf718f4c740b76804a654890d2e8a0ae68c5a076e79b88d2c215f43d9d02487b36ec74293",
+        "oldAlg": "SHA512",
+        "path": "mods/colorwheel-fabric-1.3.3-mc1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/BzHgFoGz/versions/f0rZ01T7/colorwheel-fabric-1.3.3%2Bmc1.20.1.jar",
+        "sha512": "4a81571fb923a6eb2a4fee97faae48588f913432abd28cccc84a60f6a0f4d5f1151406918591718ba998b4e29d9e46e7e43973bc71eb98e3cdd13a65bc8bd172",
+        "size": 510387
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/custom_tooltip_api-fabric-5.2.1+1.20.1.jar",
+        "oldHash": "03816454f41c77dee397cb7f65a81745c41cb8db287d0af1a025cfe2b58b0a58c07d6795adeddd0b107df919508ab7e5c308aed035bb3584a31190e3460c41dc",
+        "oldAlg": "SHA512",
+        "path": "mods/custom_tooltip_api-fabric-6.0.0-1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/RGKUGobH/versions/fVN5UVxd/custom_tooltip_api-fabric-6.0.0%2B1.20.1.jar",
+        "sha512": "eb44702629e86a05e51ed0ae1f9ccf733f8b46afebc94cf85ff88529c853759b04ff350f89c9353585a38334439daf3e6910d686fce1d1fd0fc193acbd5f39a0",
+        "size": 190651
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/dragonfight-fabric-1.20.1-5.0.jar",
+        "oldHash": "2470003461",
+        "oldAlg": "CRC32",
+        "path": "mods/dragonfight-fabric-1.20.1-5.1.jar",
+        "entry": "overrides/mods/dragonfight-fabric-1.20.1-5.1.jar",
+        "sha512": "dacf86c7df1acf9f79ed252c25ec29b1216ce2cb5932bbbd3d6fae0dbfa04d6c50597610d5b31c87ff1246d889e2d6f0fde43c06ac4dd80adf9b12496e415ba3",
+        "size": 45514
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/drippyloadingscreen_fabric_3.1.5_MC_1.20.1.jar",
+        "oldHash": "671ffaba463d605d1f14f44f6188f1b0de17910fd1543393bf0996a1af236762979bb92da9ea77646dc31c5cb85d934f5183cab5be5cd1bcd3c1e1ffe8e160c3",
+        "oldAlg": "SHA512",
+        "path": "mods/drippyloadingscreen_fabric_3.2.1_MC_1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/rmsy6SzJ/drippyloadingscreen_fabric_3.2.1_MC_1.20.1.jar",
+        "sha512": "e520cd87abd7fb70fe59e61210375cd8ebf6a67964a812c686a81a2b1c044a898e1f146b7a6f26c4bdc4722994baf247516003c471c132f3b74389562b1835a0",
+        "size": 404421
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/emi-letsdo-compat-1.8.1.jar",
+        "oldHash": "5522a59e11a1201d9a3c269813ab8083e9fdc926cc0f5f78f8ecea67ea474150260e731264ba5a870ec5c6e2742af83c6fb6850c8e004f739e86ac57bb2d9b29",
+        "oldAlg": "SHA512",
+        "path": "mods/emi-letsdo-compat-1.8.2.jar",
+        "url": "https://cdn.modrinth.com/data/k6hi4lMv/versions/MmMTCEB5/emi-letsdo-compat-1.8.2.jar",
+        "sha512": "9cdae88b092b8cb2f23fe1dad5481d3e0c0af6e461ff3fd519700225868009b74de1cfd4cacf09eb8cd1c171a5d0dee936d75536da210f6b4f6abd9e7de01919",
+        "size": 137497
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/entity_model_features_1.20.1-fabric-3.0.12.jar",
+        "oldHash": "cf8f7388c63194a700faccfed307e83d7e577d349852e1987cf2b0fcf56a3860aee98b20cd55a8f0c886adcbe0014bfb516d2a11059bdd597881238b574e3fd5",
+        "oldAlg": "SHA512",
+        "path": "mods/entity_model_features-3.3.16-1.20.1-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/qMn4Fs8G/entity_model_features-3.3.16-1.20.1-fabric.jar",
+        "sha512": "ad6690eef07936389fe9ab54eaa2e5cc3979c87eec2500ef06f5001ae942428bd10b75a49ecb1a1295ba3897284cc9ea477aa6f91959c06f0ad6780963c68a2d",
+        "size": 673597
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/entity_texture_features_1.20.1-fabric-7.0.9.jar",
+        "oldHash": "2d563ce3cbb093c720663d595e9ed4827a27ce2c371a778cb4b349f23792606926be439c2adfde3828469e0f09f8945b5ae46cd50f3f77370f2e5d1f735906e7",
+        "oldAlg": "SHA512",
+        "path": "mods/entity_texture_features-7.2.9-1.20.1-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/weMHSltx/entity_texture_features-7.2.9-1.20.1-fabric.jar",
+        "sha512": "4c9f5c9e1c8b55ac299b82b5649152727fbbf9288803c035df7253b6e4bfd5e999742b87837894b16888cea59e6c4d48b1ae27aafed0b441de34f0ac35c0e5ae",
+        "size": 820937
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/entityculling-fabric-1.12.1-mc1.20.1.jar",
+        "oldHash": "fed06594f7ddbea3fe45e94ccca0af2d4c8ba424921a892d7aa3e085122215c565f016c9ab961009363b290da0643aa98c3277d1a663ac70d64f90b33ebb2064",
+        "oldAlg": "SHA512",
+        "path": "mods/entityculling-fabric-1.12.3-mc1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/UwqQdksx/entityculling-fabric-1.12.3-mc1.20.1.jar",
+        "sha512": "c24065afacec6612e251171f4d2625ff3a75e6b916fa8482b48fce77b1fba3688c85bd939b4d113cdeb1fa7560ce160267cff38ad42a4c58c706ebdf61f4a47b",
+        "size": 1534591
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/fabric-api-0.92.12+1.20.1.jar",
+        "oldHash": "de9da2344043b3e9ef9fb7dbfff5f2577b06000c4f73f2a37959a80123141169084cece19133bd299b45feaaa4648bdaca2ea085684888cc8c55cc9134a477ca",
+        "oldAlg": "SHA512",
+        "path": "mods/fabric-api-0.92.13-1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/yrEIcolH/fabric-api-0.92.13%2B1.20.1.jar",
+        "sha512": "fbb0b2f252a5495a65a14f0a12ae850584b0504b0690aaf10442a22c518e1563456605b892889f334ac3b5c78d215c70ddb50483a463f59682689ad8997bf3ff",
+        "size": 2137259
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/fabric-language-kotlin-1.13.9+kotlin.2.3.10.jar",
+        "oldHash": "498672ee88cf703685026e74f82a85e30d980c62a1c8cc14744cb73add09a857db8d585b405e19f558ec490613642750eb00e09d8ef5a3c9578bc52b53568d51",
+        "oldAlg": "SHA512",
+        "path": "mods/fabric-language-kotlin-1.14.4-kotlin.2.5.0.jar",
+        "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+        "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+        "size": 8344584
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/fancymenu_fabric_3.10.0_MC_1.20.1.jar",
+        "oldHash": "a50a355a2322ac80a7d465ccb557c887076050e1b8440d1dd0810bf41a71ebb531b216e212da07dae7f344d03352c451ec74c8df7daf6bb03a8a8f0504b0f4c9",
+        "oldAlg": "SHA512",
+        "path": "mods/fancymenu_fabric_3.11.2_MC_1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/LbbGylPd/fancymenu_fabric_3.11.2_MC_1.20.1.jar",
+        "sha512": "6ab8bb5afb939f6a17f05413aa0eb23136944feb2d772e400267328973a77cafa3a19d71a2d67da15d304451676ab475f0e7ad2e92a2f2d763edd9a042f96d56",
+        "size": 38546684
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/fragmentum-5.4.0+1.20.1-fabric.jar",
+        "oldHash": "2346ed75f0663e01f30b9bca53a09201acbfcc9a4d6eb513ba9cd87d99ea68a801212b9db9a1bdc3209e42cf57db709f4c269242dd98469f92ebd84b1d1c7ba6",
+        "oldAlg": "SHA512",
+        "path": "mods/fragmentum-5.6.0-1.20.1-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/49C5QgTK/versions/H0dseADS/fragmentum-5.6.0%2B1.20.1-fabric.jar",
+        "sha512": "49696a652d4daacbb31934cc207c87db71f49b3b3d7bd64fe54df3aad64491c7067faa8ac4eb57437a55fdcf81a231172ff525fafd65b0671b6b779104eb1fbf",
+        "size": 9966291
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/friendsandfoes-fabric-5.0.5-mc1.20.1.jar",
+        "oldHash": "a8e11fef5f5aed8cdd288a9a258133bb8f71480974e62c7c3e492c8040ba138be0b4695094a66f9f647c4d44a5bf3ecadac63372a1bf34ed1d922b728b7dcd96",
+        "oldAlg": "SHA512",
+        "path": "mods/friendsandfoes-fabric-5.0.8-mc1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/POQ2i9zu/versions/nlHDm0Qe/friendsandfoes-fabric-5.0.8%2Bmc1.20.1.jar",
+        "sha512": "37824fcfdaf7f35d2250dfc445ee800e64e866f2605790bb69a7b9018b67574a2e65f5032065f65a328076bb3d0724d620ebebd3ac17eb212a6eb979ae925992",
+        "size": 5306990
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/geckolib-fabric-1.20.1-4.8.4.jar",
+        "oldHash": "757cf010eef44500c0722afc193d874b62fb1b3e61ba8dea952f8434b2a939536e3440e04c01bc58922d75bb76c16c605d72f9fa9157ac62806e862d9652d13f",
+        "oldAlg": "SHA512",
+        "path": "mods/geckolib-fabric-1.20.1-4.8.6.jar",
+        "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/rt5We1KU/geckolib-fabric-1.20.1-4.8.6.jar",
+        "sha512": "23991ccc3de9ef75ed167a50f1bb92f22cad678652ea0483955fb0a0a1a94259b8d91111f3d3e21942f81b9dded1cc6fed5c0350380a02e2612f6f69d6744b02",
+        "size": 976843
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/immersive_melodies-0.5.0+1.20.1-fabric.jar",
+        "oldHash": "0a1ca564eef83609a1d75ee15693af2742fe82f2ce25193e46daa717c9305ae6ab73d6427b218a726bdc20674da04de7503e9fad64856d42d53d63db1c16162d",
+        "oldAlg": "SHA512",
+        "path": "mods/immersive_melodies-0.8.6-1.20.1-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/tE8gKXId/immersive_melodies-0.8.6%2B1.20.1-fabric.jar",
+        "sha512": "ef988fc8d3da351bde22e4d0030199605d94f92b6c262c02bf687eb11798b7eb314f8b825d322bb9e5cfd2101084b3ba356c05bf3f8753f4fd44f387e2e2db16",
+        "size": 5570630
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/immersive_optimization-fabric-1.20.1-0.2.0.jar",
+        "oldHash": "2cfabf816dd763abe8c63b5eb6b9e7fd2da8f9601fac1a0cf89bab87e75a8bbba958377d815afa8f3dda5551b256c04fb8f95a014368507b337471322a0efa1e",
+        "oldAlg": "SHA512",
+        "path": "mods/immersive_optimization-fabric-1.20.1-0.3.0.jar",
+        "url": "https://cdn.modrinth.com/data/vNZgQmjg/versions/pUVO5O26/immersive_optimization-fabric-1.20.1-0.3.0.jar",
+        "sha512": "8f8fdc70fc1e51d26aee768a67d67e0e1ecef2f0fcfe72f381d12fb083bf1624dc3f5d7f011d23e172dbdb86277e37fb19586c08257d99c8d2b7f4ecf483b742",
+        "size": 57368
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/integrated_api-fabric-1.20.1-1.9.2.jar",
+        "oldHash": "6ed1f33f44c4564da6aebfa2aecd00844b3b748c3f7fbeb41ba041ddf354b6e5fc3bb545217baef4a9666ec75793337a83b21b24391d79c0ade6fada3bfa5d21",
+        "oldAlg": "SHA512",
+        "path": "mods/integrated_api-fabric-1.20.1-1.10.1.jar",
+        "url": "https://cdn.modrinth.com/data/V6fKbpBN/versions/CuWgobzR/integrated_api-fabric-1.20.1-1.10.1.jar",
+        "sha512": "ca7c08fd9df00d22ecbff5e57bb2d840c516977facb160d26b55baa5f6093ecf03cedb2792e4929649167e1dd9100bcb8043ba89aff3fca6b2b03f4ab9aa8282",
+        "size": 610291
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/integrated_villages-1.3.2+1.20.1-fabric.jar",
+        "oldHash": "04e81ca42c1c2a9560d356462d454952931ea59f93170472520aa9244803db8dbd3e4eeddbefd564f828506f89b56214a681e22ce8eb6ee96223a3420bea8f5e",
+        "oldAlg": "SHA512",
+        "path": "mods/integrated_villages-1.4.0-1.20.1-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/o1qh5qIF/versions/9W2ZT3W6/integrated_villages-1.4.0%2B1.20.1-fabric.jar",
+        "sha512": "4f1aa6180ea0d71a1176930290361411a9fe2a7baad10017b16009f205999c5650e3a12bd79e0067bb1d3584b9e5e703bd197bcdabebf850e9b216cbf810e52a",
+        "size": 4862202
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/lootintegrations-fabric-1.20.1-4.7.jar",
+        "oldHash": "2312302642",
+        "oldAlg": "CRC32",
+        "path": "mods/lootintegrations-fabric-1.20.1-4.9.jar",
+        "entry": "overrides/mods/lootintegrations-fabric-1.20.1-4.9.jar",
+        "sha512": "0ac67d543fe2bebd4cb5d2ce43242e10379402b892ea1bacbd49266720531b54db2e45120a5c477963d8f627245fe43116c675ea338d40a2e0998a14fca4f2d3",
+        "size": 50586
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/mutant-skeleton-armor-tweaks-fabric-3.1.0+1.20.1.jar",
+        "oldHash": "7ed1789a955b99dcfbed40d0cffe80e08ac2884e8fdae97f7b6b4f604cd819094ba6e48913123c1851bdb8ddd3ca223bb6a70a0cf53a64d0749b66f03115d74c",
+        "oldAlg": "SHA512",
+        "path": "mods/mutant-skeleton-armor-tweaks-fabric-4.0.0-1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/tFH21o8r/versions/BEkzGMyT/mutant-skeleton-armor-tweaks-fabric-4.0.0%2B1.20.1.jar",
+        "sha512": "d39889f595e792ac0f4c7b544e31453259669a332dfc892e2a70c8c1604553efc4ae176a2d4e5a3eb3dd0f27bf8332865d8fc95e2cf505e34bd5e3eba8046378",
+        "size": 44148
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/notenoughanimations-fabric-1.12.7-mc1.20.1.jar",
+        "oldHash": "d9dfec16eac57e0bdb1daac145d8826f7e0fdd7e1bc8e5fa60a6b6bf294ae1ac6d9f88ec316e7dbe11d9a0341986dc83bd7f14d75fd490005538801804052349",
+        "oldAlg": "SHA512",
+        "path": "mods/notenoughanimations-fabric-1.12.8-mc1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/r6VLcYEG/notenoughanimations-fabric-1.12.8-mc1.20.1.jar",
+        "sha512": "d21dd81f29bd14876f2bc3126194db19b54e6ed7dfd093f2414050270e539b1168cffb3bba92becabc97b6588a1005e75fb70ffd57e2b6d1d4b182cca57e6651",
+        "size": 1878055
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/polymorph-fabric-0.49.10+1.20.1.jar",
+        "oldHash": "2a4ab72bf6a925445fe4a8513720e26ffd47bda3e14ec5977809b533101e1a385d5a9c73bab3b2d4c6a41421f13eeeb665dab0440c6dfd16ba1a2464c46dfbbe",
+        "oldAlg": "SHA512",
+        "path": "mods/polymorph-fabric-0.49.11+1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/YGcahGOD/polymorph-fabric-0.49.11%2B1.20.1.jar",
+        "sha512": "afab1540a316e1e1be4696547d22e617182e9700d229c55831e916428b5c51d15e0fbc02fb3ea7cc362fa1f60f30e5ea7ed2f6bff9a5e606567908d3ba105805",
+        "size": 683213
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/puffish_attributes-0.8.2-1.20-fabric.jar",
+        "oldHash": "8c316841a1a8b1d3618d2e61769d9044a4d30f272a6e46b61ed96ab6aaf63db98b86078125fae15a025412fae7411af09db70971aca4f4d876dcb5721f2c63b4",
+        "oldAlg": "SHA512",
+        "path": "mods/puffish_attributes-0.8.4-1.20-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/FCFcFw09/versions/xclqeg45/puffish_attributes-0.8.4-1.20-fabric.jar",
+        "sha512": "2bd3a079ab18deb5a96187968145b745f25794a7ff475337a8a0dc4350f025475d664f2d35eb889bfd4d686ec53dd5662b32b4d29290e3643ae8c85452302de0",
+        "size": 229336
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/quests_teams_fixes-fabric-1.0.2+1.20.1.jar",
+        "oldHash": "6172a0179679aa455c967bdb8b5a3ff2cf579db8d1eae7b14883c482568d2dadcc59ad5da3480513d10d891035d1fcbdbd5cdc4b71e47babd505015e79916ab8",
+        "oldAlg": "SHA512",
+        "path": "mods/quests_teams_fixes-fabric-1.1.0-1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/SWZGEk5x/versions/ih3QkTQE/quests_teams_fixes-fabric-1.1.0%2B1.20.1.jar",
+        "sha512": "84888e808ed95de0bdbddd3429285e4003c76cec342c0db09f156b1e6d4baa59050e8c6220719db6e362342ab262159f53c24dddc9810554833a8f49815dcda2",
+        "size": 45431
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/s-lib-fabric-3.0.1+1.20.1.jar",
+        "oldHash": "7b532e2f537fdc00ae22349d9404aafb29471eb1e3472d116370811042c8ee5e8f4ebd7eed1fa8300538eab1b849fc1fe5a814d2307e28705042fefb6bdbe466",
+        "oldAlg": "SHA512",
+        "path": "mods/s-lib-fabric-4.1.1-1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/VtMfe1Va/versions/jZEz0N5z/s-lib-fabric-4.1.1%2B1.20.1.jar",
+        "sha512": "f2afea030b766df2d94d66bdea5c3d914800af8010e0e9a5191e4c64a862c209ce523597d33354836237d79f645c834d6eb7f125ad4a16148d43e86ab63765e7",
+        "size": 536977
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/simply_skills_tweaks-1.0.0.jar",
+        "oldHash": "89ab95a466924a090430b9dc87c79f98ff4eb9b748aa66145f7ebecbbc3ac443159715dcd6810752a5dd2c7cab385e31fae5de3ec35552849842a0e200391700",
+        "oldAlg": "SHA512",
+        "path": "mods/simply_skills_tweaks-fabric-2.0.0-1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/CDTwtpeD/versions/fX3TTJcd/simply_skills_tweaks-fabric-2.0.0%2B1.20.1.jar",
+        "sha512": "8fb6891dc3456cafd3eb814d43d61e8abc3a8dfd1d62fa6d1bf9a0fafe0624bc28b1ee4c458aadb00660e9b278ebf13a133da5a1b266abbafe0af0bf1734d879",
+        "size": 41798
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/simply_swords_tweaks-fabric-2.1.0+1.20.1.jar",
+        "oldHash": "c50c6d835219135a505fcddfc86588422f579945ae0ca164a7005b7e601505c2cd1c3941f0e9194526a8a147198af556e962f831832209b412314eb0710d2489",
+        "oldAlg": "SHA512",
+        "path": "mods/simply_swords_tweaks-fabric-3.0.0-1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/jZp8yNTq/versions/SIBJEsjg/simply_swords_tweaks-fabric-3.0.0%2B1.20.1.jar",
+        "sha512": "9d7f7746915b35f49d5a0e7bb382de8da5e9195d3553bd9716a1044915f32b78e923340469dbc68655521188d70d488cd55e4bbb10b7e9a4529ec7bc29ef2849",
+        "size": 45995
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/skinlayers3d-fabric-1.11.4-mc1.20.1.jar",
+        "oldHash": "3a1b05587cd84ed03ae6d056ed15829ad0a52953858a67389f874fc2ef815e401d3e8493adea67f5ab8e0a9fb36c4fcc67937aa52cbff9ef8feb030ddfe96756",
+        "oldAlg": "SHA512",
+        "path": "mods/skinlayers3d-fabric-1.12.0-mc1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/wg8JlEK4/skinlayers3d-fabric-1.12.0-mc1.20.1.jar",
+        "sha512": "7de0ae3cadd8d5585718a39e7a36c57583890af12a61b7112b2447d2978bdeb8670bdc0c8c04ce26b18f9a3f1bdd496b76c96e8bf3918e50a074d929df21d2e1",
+        "size": 1915566
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/smart_tooltip_scroll-fabric-2.4.0+1.20.1.jar",
+        "oldHash": "f57290ae83d922a596772361d9047d393b3fa6d869c56a0d109beff7a754a120c693c9177aa0822796f0b0fcfec3e5535603e50dc5113806d4cc1a07e85c1b5b",
+        "oldAlg": "SHA512",
+        "path": "mods/smart_tooltip_scroll-fabric-3.0.0-1.20-1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/ZdbrmhGV/versions/iUYKZTDt/smart_tooltip_scroll-fabric-3.0.0%2B1.20-1.20.1.jar",
+        "sha512": "2761857a1bd7c27690a1266c3555a8ee02c18d1070363cf6cc728796b663204e7575effffb7f5b3956b69f242ec14874a6fb506063a4a1313ce561679ccd157d",
+        "size": 141690
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/sollib-fabric-1.20.1-2.1.jar",
+        "oldHash": "94e9b32151cbb33b34f8b3b1572361ed1b942aa92645cc8af0fa1c23922a35ef8d16e3444d40dabfe876e11461ed13c9164e4708019dc4d83184d3ae206bd65f",
+        "oldAlg": "SHA512",
+        "path": "mods/sollib-fabric-1.20.1-2.2.jar",
+        "url": "https://cdn.modrinth.com/data/EqvAy5kA/versions/FPT74ARq/sollib-fabric-1.20.1-2.2.jar",
+        "sha512": "9f3d3e7e43a6c178dc8ec44d6d3eb79b564d0cc7209495a6542147c3f9141dcd1cb9b72f77b9238f366032f88b90b72f924f70bc293885b91b6868c96ea2d791",
+        "size": 436102
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/travelersbackpack-fabric-1.20.1-9.1.56.jar",
+        "oldHash": "60a56912c59fa4a750bbd3c8b0f87665abedfbe0120623c11886e0dc329d393d8108c2b0b05ef81b877c5c8008622cc7fca41dcce19f194327b0b418f0e773f9",
+        "oldAlg": "SHA512",
+        "path": "mods/travelersbackpack-fabric-1.20.1-9.1.57.jar",
+        "url": "https://cdn.modrinth.com/data/rlloIFEV/versions/wqS6qgnV/travelersbackpack-fabric-1.20.1-9.1.57.jar",
+        "sha512": "8cdb6a3d5ba7b1afd061e865b96e6ab5ca9e3ae55474fa2b2b68f499a0a095ca5c6f116966d1daa514697afdbf68f769f924a9c6c4545688a6ae2962cc1f3539",
+        "size": 1594026
+      },
+      {
+        "kind": "mod",
+        "oldPath": "mods/unrestricted_enchanting-fabric-1.1.0+1.20.1.jar",
+        "oldHash": "d8f19f3fb7cc3a7b782391c2c178520eafc95ff4a524c77b9bd78c9203f11fec551aa993cf6adfbca7e124542db0fbcc6a7ffe837912e3e4ea8d1b55bb36db37",
+        "oldAlg": "SHA512",
+        "path": "mods/unrestricted_enchanting-fabric-2.0.0-1.20-1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/JnC2EWFR/versions/eN3F83au/unrestricted_enchanting-fabric-2.0.0%2B1.20-1.20.1.jar",
+        "sha512": "d4c7e266816ecbfd10adda0ac30ebf3257b093335a670a163eb9b3959a66ac94c4f1835ae6812d0ad3fbc9d707a200f6cc996fc08d6a17f4a5c376e6f3d79f58",
+        "size": 39294
+      },
+      {
+        "kind": "merge_json",
+        "oldPath": "config/bards_rpg/equipment.json",
+        "oldHash": "1849232532",
+        "oldAlg": "CRC32",
+        "path": "config/bards_rpg/equipment.json",
+        "entry": "overrides/config/bards_rpg/equipment.json",
+        "sha512": "cc0916e077e5b2c42b3b99a4876b0225b0226fbd8639152886655e785f0073e0d32012ebd1a50c0c3c6b9e9c96b289d2b396ca331165ed592881c68ed4eecd40",
+        "size": 14099
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/bards_rpg/tweaks.json",
+        "oldHash": "2030610863",
+        "oldAlg": "CRC32",
+        "path": "config/bards_rpg/tweaks.json",
+        "entry": "overrides/config/bards_rpg/tweaks.json",
+        "sha512": "ab825cdbf76529019caf6b113ea71d0256832dd6042833ae08f65545fcbd3f59b7bb5daaa697cf96e003ec35fc309ce4e090a3f3d4ae26cf0e55bd994ece998c",
+        "size": 296
+      },
+      {
+        "kind": "config",
+        "path": "config/disable_lightning_render.json5",
+        "entry": "overrides/config/disable_lightning_render.json5",
+        "sha512": "89b96dc96624ad2dfe2423d5d51c9239699984995fc1baa2be298c25626ee0b4b34ac988391c2b9358ccb6307fdb2120e222c3d8c5a50362be86265b13b736da",
+        "size": 72
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/dragonfight.json",
+        "oldHash": "3371823071",
+        "oldAlg": "CRC32",
+        "path": "config/dragonfight.json",
+        "entry": "overrides/config/dragonfight.json",
+        "sha512": "b2e6c51350c680aeaca71e0ba46ad22f7ed8cfbb05cabe125ad6a9c3e26c93b507ec66f6b0efb82824c500663239ceaa243cfc59db91fd88cbad86c3edebfd49",
+        "size": 4153
+      },
+      {
+        "kind": "config",
+        "path": "config/effect_limiter.json5",
+        "entry": "overrides/config/effect_limiter.json5",
+        "sha512": "d3559ca842f6c1bb7fbb6015e278d3f160b0ff84d9f62b1bf68976ca5ba6961f2b2f07aecc6488f9cd07348b9495977cd63241d360a74d07d96371ab7e646482",
+        "size": 91350
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/extendedae.yaml",
+        "oldHash": "2794815752",
+        "oldAlg": "CRC32",
+        "path": "config/extendedae.yaml",
+        "entry": "overrides/config/extendedae.yaml",
+        "sha512": "c97d5c2173f633ed89b8bc1f6fb376f8d8c3b4edee6620405fbaa10d3766b4bf2fa9e0dcd7373a5b893ea49d5b1b53c9d4816a2edc63ceccfe6e8cfb608ed219",
+        "size": 687
+      },
+      {
+        "kind": "merge_json",
+        "oldPath": "config/forcemaster_rpg/items_v8.json",
+        "oldHash": "2521140709",
+        "oldAlg": "CRC32",
+        "path": "config/forcemaster_rpg/items_v8.json",
+        "entry": "overrides/config/forcemaster_rpg/items_v8.json",
+        "sha512": "751b92edc5280e915e09996d09bc5059071e091ac526f66cb9c1d00e917979025a2452d27f0f47b894e82e8c3458b781eb7a5903e890c368d3b70746cbb4e6c5",
+        "size": 13155
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/forcemaster_rpg/tweaks.json",
+        "oldHash": "1580384756",
+        "oldAlg": "CRC32",
+        "path": "config/forcemaster_rpg/tweaks.json",
+        "entry": "overrides/config/forcemaster_rpg/tweaks.json",
+        "sha512": "4813e80fa81b4ab33ba3cdd82880009054e730962c13da5252d7f917187eb9a83c928876fc2d7d7dfd084e50fd58db08965ff77fb8513a25647a16117cee2a78",
+        "size": 188
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/ftbquests/quests/chapters/4trophy_collection.snbt",
+        "oldHash": "1436633541",
+        "oldAlg": "CRC32",
+        "path": "config/ftbquests/quests/chapters/4trophy_collection.snbt",
+        "entry": "overrides/config/ftbquests/quests/chapters/4trophy_collection.snbt",
+        "sha512": "fa20f6cdc608ba4ae1a57e05c95529d88e9decdac8563811f9980d4c2a8313c0b7090ac7aab4d4ede1342abfd266c8d70e45a01720469602007e7d4de59a677a",
+        "size": 7816
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/ftbquests/quests/chapters/8the_prision.snbt",
+        "oldHash": "3596831015",
+        "oldAlg": "CRC32",
+        "path": "config/ftbquests/quests/chapters/8the_prision.snbt",
+        "entry": "overrides/config/ftbquests/quests/chapters/8the_prision.snbt",
+        "sha512": "c2198856615671c54c39ac7c1413d8012ea7d3d7154b7368c3a473989df74972ee0bfbcb4f669f18c568d627ea9ba6ee29fa4b24b79b1adcb7ef4a88e96bf8b9",
+        "size": 14960
+      },
+      {
+        "kind": "config",
+        "path": "config/ftbquests/quests/chapters/a_jolly_christmas.snbt",
+        "entry": "overrides/config/ftbquests/quests/chapters/a_jolly_christmas.snbt",
+        "sha512": "7de323ece052274c1105dada1381ce3bffde3fba4d36a25eda8a37d800d99725a9232e7a9d91c189cbd21656546ac7b8008a8e1d18573a19303db5193d985119",
+        "size": 8983
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/ftbquests/quests/chapters/applied_energistics_2.snbt",
+        "oldHash": "1407860801",
+        "oldAlg": "CRC32",
+        "path": "config/ftbquests/quests/chapters/applied_energistics_2.snbt",
+        "entry": "overrides/config/ftbquests/quests/chapters/applied_energistics_2.snbt",
+        "sha512": "8136734dafb14dd363eb62e812995bcd3a96d66dda28bc1f077d6d681743abe8b496f9828ef2965d8a5700a289620f5a7d6b50f3e8ecdb6caf31bedd4063c2b4",
+        "size": 93068
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/ftbquests/quests/chapters/backpacks.snbt",
+        "oldHash": "3791407183",
+        "oldAlg": "CRC32",
+        "path": "config/ftbquests/quests/chapters/backpacks.snbt",
+        "entry": "overrides/config/ftbquests/quests/chapters/backpacks.snbt",
+        "sha512": "8c6d5e233108e45e59749302636008ca2a318f3b06aab8defdc5453799d46eff0d5239c60a23d3debc04b291c1c1ff3452065373fbe16482d6a53a4e2eea8eb8",
+        "size": 37424
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/ftbquests/quests/chapters/einformation_7new_mechanics.snbt",
+        "oldHash": "3536352553",
+        "oldAlg": "CRC32",
+        "path": "config/ftbquests/quests/chapters/einformation_7new_mechanics.snbt",
+        "entry": "overrides/config/ftbquests/quests/chapters/einformation_7new_mechanics.snbt",
+        "sha512": "27c14410674c399acb0504df0579cb74a8c2fcbff09cbee54efc8f8974e4a8e46fec41ae18066b0781b3f591b4c961e1fc74683886475cf686ef3703750804ff",
+        "size": 161043
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/ftbquests/quests/chapters/elhasturian_era.snbt",
+        "oldHash": "355955788",
+        "oldAlg": "CRC32",
+        "path": "config/ftbquests/quests/chapters/elhasturian_era.snbt",
+        "entry": "overrides/config/ftbquests/quests/chapters/elhasturian_era.snbt",
+        "sha512": "40cf8420f3de95b11b42fd49185da2c3a3121051e676b7c57c644d7e7335dfad8d5b0d4b62ba0fb53395cf30974621e1e0979c9ae609535b64974a1c738b078a",
+        "size": 57571
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/ftbquests/quests/chapters/getting_started.snbt",
+        "oldHash": "1989916965",
+        "oldAlg": "CRC32",
+        "path": "config/ftbquests/quests/chapters/getting_started.snbt",
+        "entry": "overrides/config/ftbquests/quests/chapters/getting_started.snbt",
+        "sha512": "b7aefafdab9cf306a79357a0021163843507e1d12de66dd7df65720fc0c1b322c50f4d15125d8905836025a846173642765edb570a178a364498361b25dbb235",
+        "size": 14817
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/ftbquests/quests/chapters/main_story.snbt",
+        "oldHash": "2886542370",
+        "oldAlg": "CRC32",
+        "path": "config/ftbquests/quests/chapters/main_story.snbt",
+        "entry": "overrides/config/ftbquests/quests/chapters/main_story.snbt",
+        "sha512": "204ab684ac0a65147a4b13d22ee27245380c39723ae5a85a754e057c4f70816897a8a7878beb735a408a166ecdc00028a41f5ca41267415b23378ba33782e270",
+        "size": 70519
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/ftbquests/quests/chapters/the_nether.snbt",
+        "oldHash": "1565961952",
+        "oldAlg": "CRC32",
+        "path": "config/ftbquests/quests/chapters/the_nether.snbt",
+        "entry": "overrides/config/ftbquests/quests/chapters/the_nether.snbt",
+        "sha512": "867ebad26ef1babdc904ae8a4dfa1541ed71b132c6eabacc8da86f15ae67aee91ef0a15693794849601b01efe59f99bc99a60d5e7de175347493c27f13d7322c",
+        "size": 53317
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/ftbquests/quests/chapters/the_scarred_night.snbt",
+        "oldHash": "3030954428",
+        "oldAlg": "CRC32",
+        "path": "config/ftbquests/quests/chapters/the_scarred_night.snbt",
+        "entry": "overrides/config/ftbquests/quests/chapters/the_scarred_night.snbt",
+        "sha512": "4374134484953e70310ea0ba9d3fd0daf1af4e002f59696d3ab3125707911b5ce09b6ec1f996aa607fdbcf01c31c51c8b5e1ed71c422f1c2c01fb740c26ff9e6",
+        "size": 13987
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/ftbquests/quests/chapters/to_the_end.snbt",
+        "oldHash": "2124435846",
+        "oldAlg": "CRC32",
+        "path": "config/ftbquests/quests/chapters/to_the_end.snbt",
+        "entry": "overrides/config/ftbquests/quests/chapters/to_the_end.snbt",
+        "sha512": "36066596f3265fc65df161d3b29216b0ed732d45d28673d08b7eb844ff7918200442a4ee67b7274f42c548bb56d09f625e32edcf33f5a4a491b7d811a9eba598",
+        "size": 58342
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/ftbquests/quests/reward_tables/tier4rings.snbt",
+        "oldHash": "2100611162",
+        "oldAlg": "CRC32",
+        "path": "config/ftbquests/quests/reward_tables/tier4rings.snbt",
+        "entry": "overrides/config/ftbquests/quests/reward_tables/tier4rings.snbt",
+        "sha512": "c86ce48998e69ca53d68579f18128eea9941161ad3f825affd2596e7db96a2624f1753c02cf50712b2092f771a4707e5567afa5bb0bc9a773fcab7cc735c6656",
+        "size": 476
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/icarus.jsonc",
+        "oldHash": "3027080786",
+        "oldAlg": "CRC32",
+        "path": "config/icarus.jsonc",
+        "entry": "overrides/config/icarus.jsonc",
+        "sha512": "6d3525df7ab96c840a40ef24d516bdad2897b94f63a4f601660fc24e18df6a27ccd1b7b73817a2453a74779b7dd9964c9a0a4230598778702a7330e64430bc0e",
+        "size": 533
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/immersive_melodies.json",
+        "oldHash": "585947276",
+        "oldAlg": "CRC32",
+        "path": "config/immersive_melodies.json",
+        "entry": "overrides/config/immersive_melodies.json",
+        "sha512": "69e636eb99403d427410d638cc22f3b6dbc07c34bb91cf22b3e97ddb4e8d836bf5e84fdff2a93c7dd8d16105df8fd8aeb62908e0f6c9776a3599ab1c600a2b99",
+        "size": 1181
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/immersive_optimization.json",
+        "oldHash": "3464451891",
+        "oldAlg": "CRC32",
+        "path": "config/immersive_optimization.json",
+        "entry": "overrides/config/immersive_optimization.json",
+        "sha512": "26bf6e3fceb5b88385f4d35dc4412cb531d6ec73d320e3db6fc800f98c69a01607250ad484ba056be841de786c69838d9d6c5fc52476639116881ca13d893f33",
+        "size": 1086
+      },
+      {
+        "kind": "config",
+        "path": "config/integrated_api.properties",
+        "entry": "overrides/config/integrated_api.properties",
+        "sha512": "d83363e8a6c71130f8f712b8bd7279cb20a69a413c383fe6119df1f8e7c0a4d75ffb60dfcb0c42b3454876487a443b9a72c937d14a0f01f14c959a3967874d3c",
+        "size": 190
+      },
+      {
+        "kind": "config",
+        "path": "config/moogs_paths.json",
+        "entry": "overrides/config/moogs_paths.json",
+        "sha512": "f181f794f6066f13a10c3cb174ce16f3aab08ac467c664d7996ec0ecd950ee6f7e733017fab3555050d15a314842303dc1d77822b422be1f60bb623473e6b75d",
+        "size": 1245
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/moogs_structures.json",
+        "oldHash": "3842685887",
+        "oldAlg": "CRC32",
+        "path": "config/moogs_structures.json",
+        "entry": "overrides/config/moogs_structures.json",
+        "sha512": "f157fa1c9a4cd39bf2ff789e519c236608f97ca1a1f33a5740b2940952086f8ba7338b18c4c5fc803df18b8ab743a845e13df4e5a49785f1a924ec54910ef26e",
+        "size": 765
+      },
+      {
+        "kind": "config",
+        "path": "config/obe.json",
+        "entry": "overrides/config/obe.json",
+        "sha512": "ec55f434abf532c4ccf3cc9c138589486a1a187671b130acb7990b6f9d0736b989f84986bb8518f929fa37b510ca6fbf2a79c4c6f27c6c662817c7b7c39933da",
+        "size": 42
+      },
+      {
+        "kind": "config",
+        "path": "config/observable.json",
+        "entry": "overrides/config/observable.json",
+        "sha512": "27c74670adb75075fad058d5ceaf7b20c4e7786c83bae8a32f626f9782af34c9a33c2046ef60fd2a7878d378e29fec851806bbd9a67878f3a9f1cda4830763fd",
+        "size": 2
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/openpartiesandclaims-server.toml",
+        "oldHash": "1830542868",
+        "oldAlg": "CRC32",
+        "path": "config/openpartiesandclaims-server.toml",
+        "entry": "overrides/config/openpartiesandclaims-server.toml",
+        "sha512": "fc1a3481ecb4d0b772193df44c2670387fd67e6f49017f68e1db428c4ef8e8d9d38b759a294b967416ae3aec868fc447558c14bcb8a67ddf46d1c1fd92e1fb92",
+        "size": 53227
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/paxi/datapacks/HighLevelSpellbooks.zip",
+        "oldHash": "3686350336",
+        "oldAlg": "CRC32",
+        "path": "config/paxi/datapacks/HighLevelSpellbooks.zip",
+        "entry": "overrides/config/paxi/datapacks/HighLevelSpellbooks.zip",
+        "sha512": "9c92ff592662a0e51bf432a6b0f806c9a06a5ac0e00b44ad16f158a056c1a6c1b1f773003f6f229cf3b6959801efe767007df2b591c6cd3b936263a2718fd095",
+        "size": 17470
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/paxi/datapacks/alms_recipe_additions-1.20.1_1.9.1.zip",
+        "oldHash": "441464858",
+        "oldAlg": "CRC32",
+        "path": "config/paxi/datapacks/alms_recipe_additions-1.20.1_1.10.1.zip",
+        "entry": "overrides/config/paxi/datapacks/alms_recipe_additions-1.20.1_1.10.1.zip",
+        "sha512": "cf9a5ee1d4cb8eceafb883c3ee0184b910da2242ee0331844aef557e04cd7845d9c6f6c035256e59d2a79d37d54e600340a96389adf702dd8848f6e186660569",
+        "size": 100342
+      },
+      {
+        "kind": "config",
+        "path": "config/paxi/datapacks/bards_forcemaster_missing_recipes.zip",
+        "entry": "overrides/config/paxi/datapacks/bards_forcemaster_missing_recipes.zip",
+        "sha512": "48e7b57737fd3a7fa9bc9056a974d30a329062a9e6a5bbe93d74cb9ebd5286582f841b56b183a2a8394f6ab76a09c838bcea4802ac9dc9b07e7b2885c2304c89",
+        "size": 7637
+      },
+      {
+        "kind": "config",
+        "path": "config/paxi/datapacks/when-biomes-arise-1.0.1.zip",
+        "entry": "overrides/config/paxi/datapacks/when-biomes-arise-1.0.1.zip",
+        "sha512": "08f38f75647dcf87f144d16ecb836a7477c065d2af13ac12725ea3a7fd9fd2eb7b4b72253d0a0c992aafb705f5b59093167b109a6b472bbe68ee32e3ebff7c1a",
+        "size": 8277
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/paxi/resourcepacks/Prominence Custom Tooltips.zip",
+        "oldHash": "428899973",
+        "oldAlg": "CRC32",
+        "path": "config/paxi/resourcepacks/Prominence Custom Tooltips.zip",
+        "entry": "overrides/config/paxi/resourcepacks/Prominence Custom Tooltips.zip",
+        "sha512": "a59a433b533ae415af9cb7caa4d4c392eb90a7d199f6fd206b59104fc59cfd28c65ba70e340430904a12b756d87ff484539e4ead11eef05f089e581aa50ca94e",
+        "size": 5899
+      },
+      {
+        "kind": "merge_json",
+        "oldPath": "config/prominent_settings.json",
+        "oldHash": "4000413672",
+        "oldAlg": "CRC32",
+        "path": "config/prominent_settings.json",
+        "entry": "overrides/config/prominent_settings.json",
+        "sha512": "0ce672a3b556eb8826e4746a404c27220755a430537580b13ced2f50811128b80ed4fa3135395864e1184ca83d3fd1916ba34f84c7985792e1f8b4c0eb91c7b7",
+        "size": 151
+      },
+      {
+        "kind": "config",
+        "path": "config/quests_teams_fixes.json5",
+        "entry": "overrides/config/quests_teams_fixes.json5",
+        "sha512": "3ce16f6f33108e9d5c0e50742df8a776a081684e7557ed73c0639f1ad050e0cf72a4fdbd4a121ef3c7bdc84422d0d40183e97c22e6d3a6b4c0166951cfd61cc4",
+        "size": 1264
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/structureessentials.json",
+        "oldHash": "2230874648",
+        "oldAlg": "CRC32",
+        "path": "config/structureessentials.json",
+        "entry": "overrides/config/structureessentials.json",
+        "sha512": "aaccf35f77a3c2294fdcf82b662bb66dff8e4988c718968dbc53fd0f32249be8fb759f553ff7ca517b38715ec4d1b515240375a70a3c9efacb50a4cd9607fc9f",
+        "size": 3787
+      },
+      {
+        "kind": "config",
+        "path": "config/telescope.json5",
+        "entry": "overrides/config/telescope.json5",
+        "sha512": "35a2280a2605ab095def7739422fd3d05530f8b95ac4220dd911779394ae9477002b47bc410e3216ad9c1e77ed891173df4f03e8ce4a8fb90328209fad1e12b5",
+        "size": 2023
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/travelersbackpack.json5",
+        "oldHash": "4274260343",
+        "oldAlg": "CRC32",
+        "path": "config/travelersbackpack.json5",
+        "entry": "overrides/config/travelersbackpack.json5",
+        "sha512": "f72e404b76e3ae55824b7dc42c48eebdf35c566aefab705aea29dd30d2a3df4bceada9d3079c1e6a8763d4ad559c9d6b2c55c2a0202cefd5f093b77014a709c1",
+        "size": 12539
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/unrestricted_enchanting.json5",
+        "oldHash": "514988951",
+        "oldAlg": "CRC32",
+        "path": "config/unrestricted_enchanting.json5",
+        "entry": "overrides/config/unrestricted_enchanting.json5",
+        "sha512": "743a3102bce95bd87000fb6901f806f44d401cf2f1bf9bbf2790401b9445e8b398ae36a12231d1403bac56f7fae9989e48a5bcea9cbc568c9b57877f2199f7fb",
+        "size": 15761
+      },
+      {
+        "kind": "config",
+        "path": "config/vaaztraderinfo.properties",
+        "entry": "overrides/config/vaaztraderinfo.properties",
+        "sha512": "eab110ec5aa034a784be63baf4c666ef9d79c8a696c6691ccd3b18550e278ab14c830a020a8b36627eb8f03ecdb35c428f1312b3080b10b3b79238ca8577e189",
+        "size": 179
+      },
+      {
+        "kind": "config",
+        "path": "config/vanilla_enchants_expanded.json5",
+        "entry": "overrides/config/vanilla_enchants_expanded.json5",
+        "sha512": "48a2b415e31b5ba64a8f396918df873d6cbfdbc06a2bd7d2fca638b1ba2e9889ad459269fa516ec4a46d521fb30f6a12d1c0fecc238b093d8423bcfd677d8557",
+        "size": 542
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/vinery.json",
+        "oldHash": "3031326524",
+        "oldAlg": "CRC32",
+        "path": "config/vinery.json",
+        "entry": "overrides/config/vinery.json",
+        "sha512": "dd9efdb5459e23d4f8df864e0dd05206a96592e2f04612951b921b820192bb0a2d1c6bd50ed4362e1c3dc47db134cb5594aff362a103e7d5c6428f76b4cb1c38",
+        "size": 4082
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/wands.json",
+        "oldHash": "2896973878",
+        "oldAlg": "CRC32",
+        "path": "config/wands.json",
+        "entry": "overrides/config/wands.json",
+        "sha512": "e348fde32ffb93e26ef54af396d5fd28bc6ee1ab9f790ed92021c3bef04e7e0be019cdc5bb8db2418142c887915be84cfe10d138ad6174ab41b6447bb5e09db4",
+        "size": 2871
+      },
+      {
+        "kind": "config",
+        "oldPath": "config/zenith/enchantments.cfg",
+        "oldHash": "2001837262",
+        "oldAlg": "CRC32",
+        "path": "config/zenith/enchantments.cfg",
+        "entry": "overrides/config/zenith/enchantments.cfg",
+        "sha512": "2fa34ad8359dc3c996feaac83137cf1960dee0d86529ce06ef224db6d4c559acc8f5c744ed884ed24e37391c78abf6d5a03f117e7f12447f52be0c3cc43b6e66",
+        "size": 226911
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "mods/prom_weapon_tweaks-1.4.0.jar",
+      "sha512": "ac13b1b86898e156ba1eb26498a8fa6b6294937849de9b55c0dd0cbaf81215cbd2de93cccb78e0d113f827cf46f1038704498d240dc53cedfdc8a7ae2d9e5d67",
+      "size": 4370391,
+      "url": "files/ac13b1b86898/prom_weapon_tweaks-1.4.0.jar",
+      "replaces": [
+        "prom_weapon_tweaks-*.jar"
+      ]
+    },
+    {
+      "path": "mods/create_mini_rooms-0.7.3.jar",
+      "sha512": "c5171aa769e4640a15ffe4e4e3bb2b9f2875a74e50fee476eaa7a897da7c637bcfbb894ccf025418ca0b41f3f8aa7e68b4f8fbd8cc076d87d57e81561962dadd",
+      "size": 617144,
+      "url": "files/c5171aa769e4/create_mini_rooms-0.7.3.jar",
+      "replaces": [
+        "create_mini_rooms-*.jar"
+      ]
+    },
+    {
+      "path": "mods/mechanitor-0.20.2.jar",
+      "sha512": "46e2a7c0b20219185928314b9b6762c357a34862143b4b0ad44ab3b24a0d75085e699a45d82d13047a226c2e3220f36beeaa73eaf9e04eac8e7d4308fca8e4d5",
+      "size": 9655353,
+      "url": "files/46e2a7c0b202/mechanitor-0.20.2.jar",
+      "replaces": [
+        "mechanitor-*.jar"
+      ]
+    },
+    {
+      "path": "mods/create_tab_hub-1.1.0.jar",
+      "sha512": "5e0d43ff7375a16d1b1f4a2c23bf24278cb6972fd523c674e1fc7dbe0f4f68de944d8457fb54777f8b523848a63f91d5e2fa1f9f280807c08289acb478eea328",
+      "size": 114725,
+      "url": "files/5e0d43ff7375/create_tab_hub-1.1.0.jar",
+      "replaces": [
+        "create_tab_hub-*.jar"
+      ]
+    },
+    {
+      "path": "mods/hasturian_tweaks-1.0.0.jar",
+      "sha512": "fe6c325f43f7d0258c0630b0f62e400188633350076b899b2a5ca28060727333615d233e3f30343637fcf28b7c9e138f0e7f9c3b79e581b8fc77c4fd52bd910a",
+      "size": 165352,
+      "url": "files/fe6c325f43f7/hasturian_tweaks-1.0.0.jar",
+      "replaces": [
+        "hasturian_tweaks-*.jar"
+      ]
+    },
+    {
+      "path": "mods/handson_delight-fabric-1.20.1-1.7.1-fd241.jar",
+      "sha512": "84d8889c475c61f852f5ae15d35611941ebdc096679aa19ddfbc7f80d40d0858a8c0d7673d37f64c6d5d511c145f6373cfa45c66cc9c9ddb8b5067ed7b40aeb2",
+      "size": 1258789,
+      "url": "files/84d8889c475c/handson_delight-fabric-1.20.1-1.7.1-fd241.jar",
+      "replaces": [
+        "handson_delight-*.jar"
+      ]
+    },
+    {
+      "path": "mods/handson_letsdo-fabric-1.20.1-1.3.2.jar",
+      "sha512": "f22bf72e0ecf9cd66d1513f25dc09cb11511f07bb990242f99dc6d6eb53cd3a46f55d0ccca1431e9b6c61d37bc273d9ad29d9e40b374add03c620a084bb25753",
+      "size": 1246444,
+      "url": "https://cdn.modrinth.com/data/NQ7Q28qp/versions/qVskXf1S/handson_letsdo-fabric-1.20.1-1.3.2.jar",
+      "replaces": [
+        "handson_letsdo-*.jar"
+      ]
+    },
+    {
+      "path": "mods/diegesis-fabric-1.20.1-1.0.0-beta.26.jar",
+      "sha512": "d0a4362e9ab7de6daad154da405bfc43983ff62c16ecce6ef49ab9225c11b36f2cf377efcf7b2cba2e0c5806b91768068292154375235a4162aea9f018d6b2e9",
+      "size": 1918361,
+      "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/iDZgnnD3/diegesis-fabric-1.20.1-1.0.0-beta.26.jar",
+      "replaces": [
+        "diegesis-*.jar"
+      ]
+    },
+    {
+      "path": "mods/createdieselgenerators-fabric-restitched-rel7.jar",
+      "sha512": "086665630fba4b531a078a3f2b08b3f3919ed39f338b162f64c63101904a9c9dd8d2857b08192ff9a4e4907ca63562675da4a95f3a34bd634d6134e7af57e019",
+      "size": 1582264,
+      "url": "https://cdn.modrinth.com/data/zMna5NU5/versions/7Ev8fVWv/createdieselgenerators-fabric-restitched-rel7.jar",
+      "replaces": [
+        "createdieselgenerators-*.jar",
+        "creatediselgenerators-*.jar"
+      ]
+    },
+    {
+      "path": "mods/FarmersDelight-1.20.1-2.4.1+refabricated.jar",
+      "sha512": "4fa3d8756af6df2135f19b6b78972b098e75fbfb189252288f782ad00c2a56ce6b12320e8fe8975c250f0cc001daeafb24a91bb1c09717c01302225807599450",
+      "size": 8056758,
+      "url": "https://cdn.modrinth.com/data/7vxePowz/versions/Z8UNayLO/FarmersDelight-1.20.1-2.4.1%2Brefabricated.jar",
+      "replaces": [
+        "FarmersDelight-*.jar"
+      ]
+    },
+    {
+      "path": "mods/chefs-delight-1.0.4-fabric-1.20.1.jar",
+      "sha512": "bb32aa5408deacd405803341aa84ef551c8b6da8b39b7401faba1b0c7689004f6315369aced11a545e4ed31ee44967c0c68448dc5bb46d1dc05ebc8b6fee7be2",
+      "size": 118215,
+      "url": "https://cdn.modrinth.com/data/pvcsfne4/versions/XYvlR0wq/chefs-delight-1.0.4-fabric-1.20.1.jar",
+      "replaces": [
+        "chefs-delight-*.jar"
+      ]
+    },
+    {
+      "path": "mods/dynamic_resource_bars-fabric-0.8.1-1.20.1.jar",
+      "sha512": "2be8b310b058c61725b8791cc5411ccdf8f57f076422fb02eca199194556fcaa15394f8c58a4fc63c60451c3d934061cb275a82f6103b5d2eef03e51408c3588",
+      "size": 1250249,
+      "url": "files/2be8b310b058/dynamic_resource_bars-fabric-0.8.1-1.20.1.jar",
+      "replaces": [
+        "dynamic_resource_bars-*.jar"
+      ]
+    },
+    {
+      "path": "mods/coloredlight-1.1.6+mc1.20-1.20.1.jar",
+      "sha512": "327ac5843f8e8ea61dbabbf5fade75eb6e01c098025bbd71bc44de09f3de6d61d9c32cfdc1839218447fe1964d1eb9b4a79149e574f9cdd7da21b1532b23baa1",
+      "size": 181248,
+      "url": "https://cdn.modrinth.com/data/RdAn1ADa/versions/BWlLOLqs/coloredlight-1.1.6%2Bmc1.20-1.20.1.jar",
+      "replaces": [
+        "coloredlight-*.jar"
+      ]
+    },
+    {
+      "path": "mods/colored-light-bridge-1.1.0.jar",
+      "sha512": "fe46f90a3225659a58b42df1609c4af5a33523a26659e897c4f8500125f0302859558c6b34578549aae0bb76fb4e7d98df711c552ef85b2c424a3d9f68ce5d34",
+      "size": 14677,
+      "url": "files/fe46f90a3225/colored-light-bridge-1.1.0.jar",
+      "replaces": [
+        "colored-light-bridge-*.jar"
+      ]
+    },
+    {
+      "path": "config/combat_spells.json5",
+      "sha512": "0be0bc4d6f9f06b4151518e495e83e7bc593ae7aea01d8823ae13fd2b87b0488c25c5d79ad8dccbec456c49b10b6af1c90d51b3f8b8e591a1a5af7abe545be3e",
+      "size": 1746,
+      "url": "files/0be0bc4d6f9f/combat_spells.json5"
+    },
+    {
+      "path": "config/prominent/spell_engine/default_weapon_spells.json5",
+      "sha512": "0be0bc4d6f9f06b4151518e495e83e7bc593ae7aea01d8823ae13fd2b87b0488c25c5d79ad8dccbec456c49b10b6af1c90d51b3f8b8e591a1a5af7abe545be3e",
+      "size": 1746,
+      "url": "files/0be0bc4d6f9f/default_weapon_spells.json5"
+    },
+    {
+      "path": "config/simplyswords/weapon_attributes.toml",
+      "sha512": "635e57fb55fee3d675df0ca9dd704df78f80711c61a12623c6d38314ef6e1968b3bbc5b10a840db013563e54c77bd04fe13567fe1c11d328e864e8ea3bba8848",
+      "size": 4778,
+      "url": "files/635e57fb55fe/weapon_attributes.toml"
+    },
+    {
+      "path": "config/hasturian_tweaks.json",
+      "sha512": "c5dc7178c5837d84c2d7c5b9259c9256423cb4f713db206ee4cdfedd23873fada318aa35a23152504f715f1525c7c623b0cc9b3d48a3937c376f512fb964badb",
+      "size": 231,
+      "url": "files/c5dc7178c583/hasturian_tweaks.json",
+      "onlyIfMissing": true
+    },
+    {
+      "path": "config/puffish_skills/categories/prom/definitions.json",
+      "sha512": "2396ec11bdfbeb8d95d34b2ca09476208280e41d1c47a782177951f62861cc43ecf72792cf0b7f7f4cdeba40fb73748c6c8a04b8a42dc2df24eafdbe537974b4",
+      "size": 71950,
+      "url": "files/2396ec11bdfb/definitions.json"
+    },
+    {
+      "path": "config/puffish_skills/categories/prom/skills.json",
+      "sha512": "3bca2777c67912434c8ae2ecf2e812990e99e8f1cfb07bf80e8d46e19b2a613663f8aa4fe2e70104cecb941093b41f0fc8bae4d79f19023f638bd88094992a02",
+      "size": 24627,
+      "url": "files/3bca2777c679/skills.json"
+    },
+    {
+      "path": "config/puffish_skills/categories/prom/connections.json",
+      "sha512": "4beee5b58ba02ac3c2f99e62f131775bf82b0f5502488cae80c5bb723ccb71937cbc213832391662701802e1cbb39e2f02c062d9fd7e6f18a0231b4235ae5f35",
+      "size": 21153,
+      "url": "files/4beee5b58ba0/connections.json"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/create.snbt",
+      "sha512": "c897de7116fabf3f9fcb4dc46725810b24ccfa7c64a8c7b87780cae0dab4c7353b41ba59cbccdcdc9ff0c5d41e066fe9148f1fca8843392d6f7014fbd6bcf4d9",
+      "size": 81662,
+      "url": "files/c897de7116fa/create.snbt"
+    },
+    {
+      "path": "config/coloredlight.json",
+      "sha512": "d363790dece880aa2ab37049c8e9dbabbd42e7f34ff57d2a73f7c6a55fb9e7d6bbf766d07081cb39ce1e3ee04ae65f3fcf3d6ccb17eb1e75603dbbf9b50e315e",
+      "size": 112,
+      "url": "files/d363790dece8/coloredlight.json",
+      "onlyIfMissing": true
+    },
+    {
+      "path": "config/coloredlight_items.json",
+      "sha512": "90629823ea5f2609e9f18a83c7873e5f8444fc8942436af594c1b924472a8071ec8ca8c1d72274f9bd531b2b24e2db1d56423b24834b52853df4965c4bae9db6",
+      "size": 109,
+      "url": "files/90629823ea5f/coloredlight_items.json",
+      "onlyIfMissing": true
+    },
+    {
+      "path": "datapacks/prom_vaaz_trades.zip",
+      "sha512": "91d1a57f301cc9ec724a9ec5ed7965fd7c6ee7dd63905fbe813cfd4111a3cca40fcfca6423a7ccb0f6526d6d5f3706a85fe1df940b6bbdd6738a5862f2c714d4",
+      "size": 3529,
+      "url": "files/91d1a57f301c/prom_vaaz_trades.zip"
+    }
+  ],
+  "remove": [
+    "mods/drb-farmersdelight-bridge-*.jar",
+    "mods/croptopia_create_pan-*.jar",
+    "mods/pan_dishes-*.jar",
+    "mods/crop_unify_converter-*.jar"
+  ],
+  "jsonAdd": [
+    {
+      "path": "config/immersive_optimization.json",
+      "section": "entities",
+      "key": "mechanitor",
+      "value": false
+    }
+  ]
+}
