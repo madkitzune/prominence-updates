@@ -1,10 +1,13 @@
 {
   "format": 1,
-  "version": "2026-12-30.1",
-  "published": "2026-12-30",
+  "version": "2026-12-31.1",
+  "published": "2026-12-31",
   "notes": [
+    "Новые книги арканного мага: Книга Призм и Книга Изнанки, а в главе «Открытие способностей» квесты к ним (Prom Weapon Tweaks 1.7.2)",
+    "Новая модель охотничьей винтовки и коробка для патронов на 256 серебряных пуль, орудия сами берут из неё пули",
+    "Сковорода снова показывает лук, томат, капусту и другие продукты для блюд, а положенное видно внутри (Hasturian Tweaks 1.0.1)",
     "Книга прирученных существ: коснись посохом Призыва своего существа с биркой, держа книгу в инвентаре, и потом призывай его откуда угодно. Рецепт: книга, бирка, перо, золотой слиток, нить",
-    "Орудия и Лучник: навыки из книг наносят урон с огнестрелом, штык, оптика и глушитель для мушкетона, анимации видны другим игрокам (Prom Weapon Tweaks 1.6.0)",
+    "Орудия и Лучник: навыки из книг наносят урон с огнестрелом, штык, оптика и глушитель для мушкетона, анимации видны другим игрокам",
     "Vanilla Backport вместо Spring to Life: копья, сухая трава и другие новинки новых версий Minecraft",
     "Чары меча ложатся на новые копья, а «Выпад» на копья и алебарды других модов",
     "Животных на поводке можно привязать к дракону, фениксу и другим летающим питомцам",
@@ -1078,10 +1081,10 @@
   },
   "files": [
     {
-      "path": "mods/prom_weapon_tweaks-1.6.0.jar",
-      "sha512": "51a8ba6e27cd9cce67254f7d6f414b1c94f90e8f0c9b984e818f5303bb7d05bdf31693441e3edd99bd750f551fc55a28e5a507b66547676d7aba23b5318c39ec",
-      "size": 5648571,
-      "url": "files/51a8ba6e27cd/prom_weapon_tweaks-1.6.0.jar",
+      "path": "mods/prom_weapon_tweaks-1.7.2.jar",
+      "sha512": "4df80fda66ea9007728ae4ec88bb29a9fe64daade26d340cc159e7e0b249dbae64a68ca56fe7e172971f9580962210fea24cb96e8ffc1e50d9648c4fc5326d3c",
+      "size": 5972432,
+      "url": "files/4df80fda66ea/prom_weapon_tweaks-1.7.2.jar",
       "replaces": [
         "prom_weapon_tweaks-*.jar"
       ]
@@ -1114,10 +1117,10 @@
       ]
     },
     {
-      "path": "mods/hasturian_tweaks-1.0.0.jar",
-      "sha512": "fe6c325f43f7d0258c0630b0f62e400188633350076b899b2a5ca28060727333615d233e3f30343637fcf28b7c9e138f0e7f9c3b79e581b8fc77c4fd52bd910a",
-      "size": 165352,
-      "url": "files/fe6c325f43f7/hasturian_tweaks-1.0.0.jar",
+      "path": "mods/hasturian_tweaks-1.0.1.jar",
+      "sha512": "d5fabe434d61db08c483af8e91f4c85a3cf2eb6c89fe8b14c1ddde3281c7949d654a833e37dc0e2362227400cdcb15a0e39f5a4a8c9793d53a58d5fd69c76ad3",
+      "size": 168645,
+      "url": "files/d5fabe434d61/hasturian_tweaks-1.0.1.jar",
       "replaces": [
         "hasturian_tweaks-*.jar"
       ]
@@ -1425,6 +1428,12 @@
       "replaces": [
         "vb-x-ru-[0-9]*.jar"
       ]
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/e_spell_books.snbt",
+      "sha512": "d3237039da0be1c4d2e168cca37173dd6058b381060322555c48b996491673c1124f265fd00448cfc4cbae1a251a8e0f4be58685a950f03853c122baf5c1eb67",
+      "size": 19169,
+      "url": "files/d3237039da0b/e_spell_books.snbt"
     }
   ],
   "remove": [
