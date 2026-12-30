@@ -1,14 +1,19 @@
 {
   "format": 1,
-  "version": "2026-12-29.3",
-  "published": "2026-12-29",
+  "version": "2026-12-30.1",
+  "published": "2026-12-30",
   "notes": [
-    "Четыре новых орудия, в том числе затворная винтовка, с анимациями и звуками (Prom Weapon Tweaks 1.5.1)",
+    "Книга прирученных существ: коснись посохом Призыва своего существа с биркой, держа книгу в инвентаре, и потом призывай его откуда угодно. Рецепт: книга, бирка, перо, золотой слиток, нить",
+    "Орудия и Лучник: навыки из книг наносят урон с огнестрелом, штык, оптика и глушитель для мушкетона, анимации видны другим игрокам (Prom Weapon Tweaks 1.6.0)",
+    "Vanilla Backport вместо Spring to Life: копья, сухая трава и другие новинки новых версий Minecraft",
+    "Чары меча ложатся на новые копья, а «Выпад» на копья и алебарды других модов",
+    "Животных на поводке можно привязать к дракону, фениксу и другим летающим питомцам",
+    "Ламповые светильники с настройкой яркости, цвета и дальности",
+    "Четыре новых орудия, в том числе затворная винтовка, с анимациями и звуками",
     "Руническая кузница снимает и ставит руны на уникальное оружие Simply Swords",
     "Перчатка Механитора: на цепи можно висеть, подниматься, спускаться и качаться (Mini Rooms 0.8.0)",
     "Капсулы Tech Reborn работают как вёдра: в горелке блейза, печах и рецептах",
     "Мобы больше не светятся зелёным от цветного света (Colored Light Bridge 1.2.0)",
-    "Сухая трава и другие новинки весеннего обновления Minecraft",
     "Механитор 0.21.0: новый класс, роботы, стационарные орудия и босс «Павший механитор», литания спокойствия",
     "Новые дополнения для Create: Enchantment Industry, Power Loader, Deco, Interiors, Bells & Whistles",
     "Tom’s Simple Storage и терминалы хранилища для механизмов Create",
@@ -1073,10 +1078,10 @@
   },
   "files": [
     {
-      "path": "mods/prom_weapon_tweaks-1.5.1.jar",
-      "sha512": "793b7af6a0d30b3cb4295f83588c8c25fd61b21af0e0cf01bc673045beb834429a01589cfaafae68f27537826189dad0b73a5d3629eb639c1f992225fa8c5157",
-      "size": 5510766,
-      "url": "files/793b7af6a0d3/prom_weapon_tweaks-1.5.1.jar",
+      "path": "mods/prom_weapon_tweaks-1.6.0.jar",
+      "sha512": "51a8ba6e27cd9cce67254f7d6f414b1c94f90e8f0c9b984e818f5303bb7d05bdf31693441e3edd99bd750f551fc55a28e5a507b66547676d7aba23b5318c39ec",
+      "size": 5648571,
+      "url": "files/51a8ba6e27cd/prom_weapon_tweaks-1.6.0.jar",
       "replaces": [
         "prom_weapon_tweaks-*.jar"
       ]
@@ -1359,12 +1364,66 @@
       ]
     },
     {
-      "path": "mods/spring_to_life-fabric-1.3.3-1.20.1.jar",
-      "sha512": "bf0e9bfe03f8e9c3e99afd5d31d1a2b367b15b7a85d282d1724d2aa81cf6a9264d380d43191286f3b910dd92917498cd78c95ff8604624ce1e0434c280d84eff",
-      "size": 1808445,
-      "url": "https://cdn.modrinth.com/data/RU1Os6h8/versions/OuzRoxbU/spring_to_life-fabric-1.3.3-1.20.1.jar",
+      "path": "mods/Platform-fabric-1.20.1-1.4.2.jar",
+      "sha512": "f75535c7cb913cfcc55f45c97b84d89c4b6dab23b52772cf197827c236ff9a6c1d696667da12c4885b5b4c500517711faf3e39984f257357f31fdddaf540391f",
+      "size": 1052235,
+      "url": "https://cdn.modrinth.com/data/i6fiqm5y/versions/vghFfekW/Platform-fabric-1.20.1-1.4.2.jar",
       "replaces": [
-        "spring_to_life-fabric-[0-9]*.jar"
+        "Platform-fabric-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/VanillaBackport-fabric-1.20.1-1.2.2.jar",
+      "sha512": "ff90c8edb7ca94be2b7d0e82214cc1b3bafe6e4dbf70aff3d4f54964cd192db40643188c78735d4b3e54e28186f035064a8e5b9a8989420c8cbfe32c48a8c085",
+      "size": 65382622,
+      "url": "https://cdn.modrinth.com/data/6xwxDTgf/versions/SgvHEKg5/VanillaBackport-fabric-1.20.1-1.2.2.jar",
+      "replaces": [
+        "VanillaBackport-fabric-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/beast_ledger-1.0.0.jar",
+      "sha512": "5af157ab426665b108c3081b6c88d4e94d005921d023efa9bb28429f9d5ca97c5f7ead6433e60b0dcb1598571f9fb9df43c1b5365341497a383cb06c6c82125a",
+      "size": 204046,
+      "url": "files/5af157ab4266/beast_ledger-1.0.0.jar",
+      "replaces": [
+        "beast_ledger-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/polearm_enchants-1.0.0.jar",
+      "sha512": "43a090671002ab7a2c9047a997a57824833d6b683ec9988d4cd4934b8d2e16861a724c47951663c0d4cd89c90f1c989a08a0ee84c37da2abccd26f8e42ae2f3e",
+      "size": 14123,
+      "url": "files/43a090671002/polearm_enchants-1.0.0.jar",
+      "replaces": [
+        "polearm_enchants-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/sky_leash-1.0.0.jar",
+      "sha512": "09191f410699e3954458cdfef41f0bb1deb670a7e3f0aeb02dc6d72671a88411b565e8d707fb83e2000632fbdd917f16124ee83545d92eb6191bab7fbfb6883a",
+      "size": 7891,
+      "url": "files/09191f410699/sky_leash-1.0.0.jar",
+      "replaces": [
+        "sky_leash-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/tube_lamps-1.0.0.jar",
+      "sha512": "c45077a05bb2fbdf3d03ab9014d6488dc84b374d99505fb7910dae5e3cf3edb00167aba0d59f3017db63e4ad6e5557af8cd7e930522ba1a9df6fa381bd89aa67",
+      "size": 58309,
+      "url": "files/c45077a05bb2/tube_lamps-1.0.0.jar",
+      "replaces": [
+        "tube_lamps-[0-9]*.jar"
+      ]
+    },
+    {
+      "path": "mods/vb-x-ru-3.0.jar",
+      "sha512": "78ea34385eae3fd7c17eabc3a38c4b334f571f29d180e191249b9fd54f383079bde526f54d84435e66a5f7baa9a9287ed4a2467cbf23eb9f89530292f53ca048",
+      "size": 213552,
+      "url": "https://cdn.modrinth.com/data/y4VzLoNa/versions/8y21UA6S/vb-x-ru-3.0.jar",
+      "replaces": [
+        "vb-x-ru-[0-9]*.jar"
       ]
     }
   ],
@@ -1372,7 +1431,8 @@
     "mods/drb-farmersdelight-bridge-*.jar",
     "mods/croptopia_create_pan-*.jar",
     "mods/pan_dishes-*.jar",
-    "mods/crop_unify_converter-*.jar"
+    "mods/crop_unify_converter-*.jar",
+    "mods/spring_to_life-*.jar"
   ],
   "jsonAdd": [
     {
