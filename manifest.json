@@ -1,8 +1,12 @@
 {
   "format": 1,
-  "version": "2026-12-31.2",
-  "published": "2026-12-31",
+  "version": "2027-01-01.1",
+  "published": "2027-01-01",
   "notes": [
+    "Новое возвышение арканного мага «Отражения архимага»: два двойника 10 секунд повторяют заклинания, а в конце летят копьями. Узел стоит в дереве талантов рядом с Архимагом (Prom Weapon Tweaks 1.9.1)",
+    "Возвышение лучника стало дождём стрел: он падает туда, куда ты смотришь",
+    "Лучник: цепь передаёт связанным врагам 70% урона, звёзды с неба бьют втрое чаще, но каждая вдвое слабее",
+    "Новые анимации возвышений: «Раскол небес», «Катаклизм», «Праведный щит», «Праведные молоты», «Костяной доспех» и «Диссонанс»",
     "Перчатка Механитора тратит вдвое меньше заряда (Mini Rooms 0.8.1)",
     "Под ником у книг Призм и Изнанки и у механиторов правильные значки и названия: «Хранитель Граней», «Ткач Разломов», «Механитор», «Осадный Инженер» (Prom Weapon Tweaks 1.7.4)",
     "Блоки кристаллов Mythic Upgrades дробятся колёсами Create: 2 осколка и ещё 1 с шансом 50%",
@@ -1085,10 +1089,10 @@
   },
   "files": [
     {
-      "path": "mods/prom_weapon_tweaks-1.7.4.jar",
-      "sha512": "16fc18a41eca69f390c5432f876127ce36eeddea76201189b3fad0c5154e6109a4ca56a51cdde24df497c9e69b401e30f3d1b9e7235af9975310a031c5877e67",
-      "size": 5976751,
-      "url": "files/16fc18a41eca/prom_weapon_tweaks-1.7.4.jar",
+      "path": "mods/prom_weapon_tweaks-1.9.1.jar",
+      "sha512": "f094f8a576b8e38424ecd9ee20752b8430ef622944215e38a685aba723ec9590e24ffe1c661c8b5dc0695c6dc4eb99f165e94ebe9d03e859f42beff25c57054a",
+      "size": 6105859,
+      "url": "files/f094f8a576b8/prom_weapon_tweaks-1.9.1.jar",
       "replaces": [
         "prom_weapon_tweaks-*.jar"
       ]
@@ -1238,21 +1242,21 @@
     },
     {
       "path": "config/puffish_skills/categories/prom/definitions.json",
-      "sha512": "2396ec11bdfbeb8d95d34b2ca09476208280e41d1c47a782177951f62861cc43ecf72792cf0b7f7f4cdeba40fb73748c6c8a04b8a42dc2df24eafdbe537974b4",
-      "size": 71950,
-      "url": "files/2396ec11bdfb/definitions.json"
+      "sha512": "145794cd308a4dac22dd0da3917414fe3ef4f1cf3664934d254e57f7de62d1ccf993019eb9cc97c97cc5248d1dc6c69644e799ebf20340b3e8ca5bcbc0ab6c3c",
+      "size": 73551,
+      "url": "files/145794cd308a/definitions.json"
     },
     {
       "path": "config/puffish_skills/categories/prom/skills.json",
-      "sha512": "3bca2777c67912434c8ae2ecf2e812990e99e8f1cfb07bf80e8d46e19b2a613663f8aa4fe2e70104cecb941093b41f0fc8bae4d79f19023f638bd88094992a02",
-      "size": 24627,
-      "url": "files/3bca2777c679/skills.json"
+      "sha512": "fd27fa1a410fed7a5d4661a05c5487056cd094a67b1b4805ecbdd9050ebb42f1a0e63da893e53e8d56944b956941dfe6410e9a6d0e9334c61de38ce5c8694ee9",
+      "size": 24734,
+      "url": "files/fd27fa1a410f/skills.json"
     },
     {
       "path": "config/puffish_skills/categories/prom/connections.json",
-      "sha512": "4beee5b58ba02ac3c2f99e62f131775bf82b0f5502488cae80c5bb723ccb71937cbc213832391662701802e1cbb39e2f02c062d9fd7e6f18a0231b4235ae5f35",
-      "size": 21153,
-      "url": "files/4beee5b58ba0/connections.json"
+      "sha512": "ee68e4ac708bf8377d1e356d7b5708865f2c53014177d37933bfe4765d9d45ced99e1e765a304e8ad7418ae7a0b3016bd4f6c790d4cbae97a2ef06ed37666a14",
+      "size": 21211,
+      "url": "files/ee68e4ac708b/connections.json"
     },
     {
       "path": "config/ftbquests/quests/chapters/create.snbt",
