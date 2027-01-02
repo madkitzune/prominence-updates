@@ -1,8 +1,9 @@
 {
   "format": 1,
-  "version": "2027-01-01.1",
-  "published": "2027-01-01",
+  "version": "2027-01-02.1",
+  "published": "2027-01-02",
   "notes": [
+    "Огнестрел: урон охотничьих орудий больше не разгоняется до сотен, бонус дальнего урона теперь слабее (настройка Gun Scaling). Мушкетон бьёт примерно на 95, с критом на 140. Игру нужно перезапустить",
     "Новое возвышение арканного мага «Отражения архимага»: два двойника 10 секунд повторяют заклинания, а в конце летят копьями. Узел стоит в дереве талантов рядом с Архимагом (Prom Weapon Tweaks 1.9.1)",
     "Возвышение лучника стало дождём стрел: он падает туда, куда ты смотришь",
     "Лучник: цепь передаёт связанным врагам 70% урона, звёзды с неба бьют втрое чаще, но каждая вдвое слабее",
@@ -1448,13 +1449,19 @@
       "sha512": "00e8e2c342e062f89aa07ece3a8d7ae24c72527e3c8c08828851da013be17d3da4b3dbab5a9121675220673785ddde423cbc51e8183332bcd00f00ed0372efa1",
       "size": 5281,
       "url": "files/00e8e2c342e0/mythic_crystals_economy.zip"
+    },
+    {
+      "path": "config/gun-scaling/gun_scaling.json",
+      "sha512": "f2017ac35454cfea15adf9f046d511493e9f4a4505e202bc91cbd8551c399e0029d1863d6cdcf39aca02855beb09e6ce7781a79b239cb8ff4664b0bd4f5937d0",
+      "size": 1801,
+      "url": "files/f2017ac35454/gun_scaling.json"
     }
   ],
   "remove": [
-    "mods/drb-farmersdelight-bridge-*.jar",
-    "mods/croptopia_create_pan-*.jar",
-    "mods/pan_dishes-*.jar",
     "mods/crop_unify_converter-*.jar",
+    "mods/croptopia_create_pan-*.jar",
+    "mods/drb-farmersdelight-bridge-*.jar",
+    "mods/pan_dishes-*.jar",
     "mods/spring_to_life-*.jar"
   ],
   "jsonAdd": [
