@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "version": "2027-01-02.2",
+  "version": "2027-01-02.3",
   "published": "2027-01-02",
   "notes": [
-    "Расширенный вырезатель берёт полные стаки; стрелки страниц закреплены снизу. Рубиновый огонь теперь совместим с любыми предметами. Исправлен краш запуска AE2."
+    "Исправлен краш при запуске ExtendedAE: позиционирование стрелок больше не зависит от @Shadow унаследованных полей."
   ],
   "base": {
     "id": "4.1.9-to-selective-4.2.0",
@@ -1099,10 +1099,10 @@
       ]
     },
     {
-      "path": "mods/hasturian_tweaks-1.0.3.jar",
-      "sha512": "752f0bdb4ca8cf08ecfe47826a176ca9b6a5e4c951878fc7b4c77329462ce94b3e041b6d7449ea28416e07db7879ebe9618c3d6601a54b5bd98cafc48dab6694",
-      "size": 174074,
-      "url": "files/752f0bdb4ca8/hasturian_tweaks-1.0.3.jar",
+      "path": "mods/hasturian_tweaks-1.0.4.jar",
+      "sha512": "5d16efa47302c21a549f60e266fe32a026c0ac1ef52ffc3c66a4a8000c3c70c672de2cc547e9e649f591598bb715cca522a0dae5a6f2e430ba2bf63e7d0fc043",
+      "size": 174695,
+      "url": "files/5d16efa47302/hasturian_tweaks-1.0.4.jar",
       "replaces": [
         "hasturian_tweaks-*.jar"
       ]
